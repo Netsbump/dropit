@@ -1,5 +1,5 @@
-import { WorkoutCategory } from '../../domain/workout-category.entity';
 import { CoachFilterConditions } from '../../../auth/application/ports/member.repository.port';
+import { WorkoutCategory } from '../../domain/workout-category.entity';
 
 export const WORKOUT_CATEGORY_REPO = Symbol('WORKOUT_CATEGORY_REPO');
 

@@ -1,20 +1,20 @@
-import { ExerciseDetail } from '@/features/exercises/exercise-detail';
-import { api } from '@/lib/api';
-import { useTranslation } from '@dropit/i18n';
-import { useQuery, useQueryClient } from '@tanstack/react-query';
-import { createFileRoute } from '@tanstack/react-router';
-import { useState, useEffect } from 'react';
-import { columns } from '@/features/exercises/columns';
-import { DataTable } from '@/components/ui/data-table';
 import { CreationDialog } from '@/components/shared/creation-dialog';
-import { ExerciseCreationForm } from '@/features/exercises/exercise-creation-form';
 import { Button } from '@/components/ui/button';
+import { DataTable } from '@/components/ui/data-table';
 import { DetailsPanel } from '@/components/ui/details-panel';
 import { HeroCard } from '@/components/ui/hero-card';
 import { Input } from '@/components/ui/input';
 import { Spinner } from '@/components/ui/spinner';
+import { columns } from '@/features/exercises/columns';
+import { ExerciseCreationForm } from '@/features/exercises/exercise-creation-form';
+import { ExerciseDetail } from '@/features/exercises/exercise-detail';
 import { usePageMeta } from '@/hooks/use-page-meta';
+import { api } from '@/lib/api';
+import { useTranslation } from '@dropit/i18n';
+import { useQuery, useQueryClient } from '@tanstack/react-query';
+import { createFileRoute } from '@tanstack/react-router';
 import { Library, Search } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 export const Route = createFileRoute('/_home/library/exercises')({
   component: ExercisesPage,

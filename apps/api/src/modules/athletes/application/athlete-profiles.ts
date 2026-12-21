@@ -12,6 +12,10 @@ import {
   UserDoesNotBelongToOrganizationError,
   UserProfileNotFoundError,
 } from './errors/athlete.errors';
+import type {
+  AthleteDetailsReadModel,
+  PaginatedAthleteDetailsReadModel,
+} from './models/athlete-details.read-model';
 import { IAthleteAccessPolicy } from './policies/athlete-access-policy.interface';
 import type { IAthleteProfiles } from './ports/in/athlete-profiles.port';
 import { IAthleteUserProfile } from './ports/out/athlete-user-profile.port';
@@ -20,10 +24,6 @@ import {
   IAthleteRepository,
 } from './ports/out/athlete.repository.port';
 import { IOrganizationMembership } from './ports/out/organization-membership.port';
-import type {
-  AthleteDetailsReadModel,
-  PaginatedAthleteDetailsReadModel,
-} from './models/athlete-details.read-model';
 
 export class AthleteProfiles implements IAthleteProfiles {
   constructor(

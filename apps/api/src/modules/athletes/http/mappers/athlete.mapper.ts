@@ -4,10 +4,10 @@ import type {
   CreateAthleteInput,
   UpdateAthleteInput,
 } from '@dropit/schemas';
-import type { AthleteCreation, AthleteUpdate } from '../../domain/athlete';
-import type { AthleteDetailsReadModel } from '../../application/models/athlete-details.read-model';
-import { Athlete } from '../../domain/athlete';
 import type { UserId } from '../../../../shared/kernel/identity';
+import type { AthleteDetailsReadModel } from '../../application/models/athlete-details.read-model';
+import type { AthleteCreation, AthleteUpdate } from '../../domain/athlete';
+import { Athlete } from '../../domain/athlete';
 import { generateAthleteId } from '../../domain/athlete-id';
 
 const toBirthdayDate = (birthday: string): Date =>

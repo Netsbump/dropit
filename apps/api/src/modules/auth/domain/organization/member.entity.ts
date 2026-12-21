@@ -1,3 +1,4 @@
+import { ORGANIZATION_ROLE, type OrganizationRole } from '@dropit/schemas';
 import {
   Check,
   Entity,
@@ -5,7 +6,6 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
-import { ORGANIZATION_ROLE, type OrganizationRole } from '@dropit/schemas';
 import { User } from '../auth/user.entity';
 import { Organization } from './organization.entity';
 

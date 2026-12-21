@@ -1,17 +1,17 @@
 import { exerciseContract } from '@dropit/contract';
-import { Controller, UseGuards, Inject } from '@nestjs/common';
+import { Controller, Inject, UseGuards } from '@nestjs/common';
 import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
-import {
-  IExerciseUseCases,
-  EXERCISE_USE_CASES,
-} from '../../application/ports/exercise-use-cases.port';
-import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
-import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
-import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
 import {
   AuthenticatedUser,
   CurrentUser,
 } from '../../../auth/infrastructure/decorators/auth.decorator';
+import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
+import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
+import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
+import {
+  EXERCISE_USE_CASES,
+  IExerciseUseCases,
+} from '../../application/ports/exercise-use-cases.port';
 import { ExerciseMapper } from '../mappers/exercise.mapper';
 import { ExercisePresenter } from '../presenters/exercise.presenter';
 

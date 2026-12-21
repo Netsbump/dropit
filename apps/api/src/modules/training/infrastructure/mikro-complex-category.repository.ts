@@ -1,8 +1,8 @@
 import { EntityManager, EntityRepository } from '@mikro-orm/core';
-import { ComplexCategory } from '../domain/complex-category.entity';
-import { IComplexCategoryRepository } from '../application/ports/complex-category.repository.port';
 import { Injectable } from '@nestjs/common';
 import { CoachFilterConditions } from '../../auth/application/ports/member.repository.port';
+import { IComplexCategoryRepository } from '../application/ports/complex-category.repository.port';
+import { ComplexCategory } from '../domain/complex-category.entity';
 
 @Injectable()
 export class MikroComplexCategoryRepository

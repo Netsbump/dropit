@@ -1,5 +1,5 @@
-import { InvitationException } from '../../application/exceptions/invitation.exceptions';
 import type { InvitableOrganizationRole } from '@dropit/schemas';
+import { InvitationException } from '../../application/exceptions/invitation.exceptions';
 
 export const OnboardingPresenter = {
   presentCoachAccessAccepted() {

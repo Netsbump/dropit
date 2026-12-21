@@ -1,5 +1,5 @@
-import { CoachFilterConditions } from './member.repository.port';
 import type { OrganizationRole } from '@dropit/schemas';
+import { CoachFilterConditions } from './member.repository.port';
 
 /**
  * Member Use Cases Port

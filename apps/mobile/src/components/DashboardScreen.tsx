@@ -1,14 +1,14 @@
-import React, { useState, useEffect } from 'react';
-import { View, Text, StyleSheet } from 'react-native';
+import type { AthleteDetailsDto } from '@dropit/schemas';
 import { StatusBar } from 'expo-status-bar';
-import DashboardCarousel from './DashboardCarousel';
-import BottomNavigation from './BottomNavigation';
+import React, { useState, useEffect } from 'react';
+import { StyleSheet, Text, View } from 'react-native';
+import { api } from '../lib/api';
+import { authClient } from '../lib/auth-client';
 import AccountScreen from './AccountScreen';
+import BottomNavigation from './BottomNavigation';
+import DashboardCarousel from './DashboardCarousel';
 import PRScreen from './PRScreen';
 import TrainingScreen from './TrainingScreen';
-import { authClient } from '../lib/auth-client';
-import { api } from '../lib/api';
-import type { AthleteDetailsDto } from '@dropit/schemas';
 
 export default function DashboardScreen() {
   const [activeTab, setActiveTab] = useState<'pr' | 'dashboard' | 'account'>(

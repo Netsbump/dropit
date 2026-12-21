@@ -1,12 +1,12 @@
-import { Link, createFileRoute } from '@tanstack/react-router';
-import { useTranslation } from '@dropit/i18n';
-import { usePageMeta } from '@/hooks/use-page-meta';
-import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardHeader } from '@/components/ui/card';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { lazy, Suspense, useEffect } from 'react';
+import { usePageMeta } from '@/hooks/use-page-meta';
 import { cn } from '@/lib/utils';
+import { useTranslation } from '@dropit/i18n';
+import { Link, createFileRoute } from '@tanstack/react-router';
 import { ArrowRight } from 'lucide-react';
+import { Suspense, lazy, useEffect } from 'react';
 
 const ParticipationChart = lazy(() =>
   import('@/features/dashboard/dashboard-charts').then((m) => ({

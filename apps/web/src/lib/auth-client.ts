@@ -1,10 +1,10 @@
-import { createAuthClient } from 'better-auth/react';
 import {
-  organizationClient,
   adminClient,
   emailOTPClient,
   inferAdditionalFields,
+  organizationClient,
 } from 'better-auth/client/plugins';
+import { createAuthClient } from 'better-auth/react';
 import config from '../config';
 
 const authClient = createAuthClient({

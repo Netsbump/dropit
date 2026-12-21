@@ -1,11 +1,11 @@
 import {
-  AreaChart,
   Area,
+  AreaChart,
+  Cell,
+  Pie,
+  PieChart,
   ResponsiveContainer,
   Tooltip,
-  PieChart,
-  Pie,
-  Cell,
 } from 'recharts';
 
 const PARTICIPATION_DATA = [

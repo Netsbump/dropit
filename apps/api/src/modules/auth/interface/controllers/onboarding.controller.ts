@@ -1,9 +1,9 @@
 import { onboardingContract } from '@dropit/contract';
 import { Controller, Inject } from '@nestjs/common';
-import { tsRestHandler, TsRestHandler } from '@ts-rest/nest';
+import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
 import {
-  ONBOARDING_USE_CASES,
   IOnboardingUseCases,
+  ONBOARDING_USE_CASES,
 } from '../../application/ports/onboarding-use-cases.port';
 import { Public } from '../../infrastructure/decorators/auth.decorator';
 import { OnboardingPresenter } from '../presenters/onboarding.presenter';

@@ -1,4 +1,4 @@
-import { api } from '@/lib/api';
+import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { CardContent, CardHeader } from '@/components/ui/card';
 import {
@@ -18,7 +18,10 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
+import { Separator } from '@/components/ui/separator';
 import { toast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
+import { getCategoryBadgeVariant } from '@/utils';
 import { UpdateExerciseInput, updateExerciseSchema } from '@dropit/schemas';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
@@ -27,9 +30,6 @@ import { fr } from 'date-fns/locale';
 import { useState } from 'react';
 import { useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { Badge } from '@/components/ui/badge';
-import { getCategoryBadgeVariant } from '@/utils';
-import { Separator } from '@/components/ui/separator';
 
 interface ExerciseDetailProps {
   exercise: {

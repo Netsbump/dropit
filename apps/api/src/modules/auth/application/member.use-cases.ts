@@ -1,9 +1,9 @@
+import type { OrganizationRole } from '@dropit/schemas';
+import { IMemberUseCases } from './ports/member-use-cases.port';
 import {
   CoachFilterConditions,
   IMemberRepository,
 } from './ports/member.repository.port';
-import { IMemberUseCases } from './ports/member-use-cases.port';
-import type { OrganizationRole } from '@dropit/schemas';
 
 /**
  * Member Use Cases Implementation

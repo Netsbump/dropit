@@ -1,11 +1,11 @@
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Badge } from '@/components/ui/badge';
 import { Checkbox } from '@/components/ui/checkbox';
+import { getLevelBadgeVariant } from '@/utils';
 import { useTranslation } from '@dropit/i18n';
 import { AthleteDetailsDto } from '@dropit/schemas';
 import { ColumnDef } from '@tanstack/react-table';
 import { Mars, Venus } from 'lucide-react';
-import { getLevelBadgeVariant } from '@/utils';
 
 export function useAthleteColumns(): ColumnDef<AthleteDetailsDto>[] {
   const { t } = useTranslation(['athletes']);

@@ -1,17 +1,17 @@
 import { complexCategoryContract } from '@dropit/contract';
-import { Controller, UseGuards, Inject } from '@nestjs/common';
+import { Controller, Inject, UseGuards } from '@nestjs/common';
 import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
-import {
-  IComplexCategoryUseCases,
-  COMPLEX_CATEGORY_USE_CASES,
-} from '../../application/ports/complex-category-use-cases.port';
-import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
-import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
-import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
 import {
   AuthenticatedUser,
   CurrentUser,
 } from '../../../auth/infrastructure/decorators/auth.decorator';
+import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
+import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
+import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
+import {
+  COMPLEX_CATEGORY_USE_CASES,
+  IComplexCategoryUseCases,
+} from '../../application/ports/complex-category-use-cases.port';
 import { ComplexCategoryMapper } from '../mappers/complex-category.mapper';
 import { ComplexCategoryPresenter } from '../presenters/complex-category.presenter';
 

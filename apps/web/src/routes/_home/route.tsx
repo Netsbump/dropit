@@ -1,15 +1,15 @@
+import { AppHeader } from '@/components/layout/app-header';
+import { AppSidebar } from '@/components/layout/app-sidebar';
+import { getBackOfficeAccessState } from '@/features/auth/auth-access';
+import { getHeaderTabs } from '@/features/navigation/header-tabs';
+import { PageMetaProvider } from '@/hooks/use-page-meta';
+import { useTranslation } from '@dropit/i18n';
 import {
   Outlet,
   createFileRoute,
   redirect,
   useMatches,
 } from '@tanstack/react-router';
-import { AppSidebar } from '@/components/layout/app-sidebar';
-import { AppHeader } from '@/components/layout/app-header';
-import { useTranslation } from '@dropit/i18n';
-import { PageMetaProvider } from '@/hooks/use-page-meta';
-import { getBackOfficeAccessState } from '@/features/auth/auth-access';
-import { getHeaderTabs } from '@/features/navigation/header-tabs';
 
 export const Route = createFileRoute('/_home')({
   beforeLoad: async () => {

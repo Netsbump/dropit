@@ -1,7 +1,7 @@
 import { EntityManager, EntityRepository } from '@mikro-orm/core';
 import { Injectable } from '@nestjs/common';
-import { Invitation } from '../../domain/organization/invitation.entity';
 import { IInvitationRepository } from '../../application/ports/invitation.repository.port';
+import { Invitation } from '../../domain/organization/invitation.entity';
 
 @Injectable()
 export class MikroInvitationRepository

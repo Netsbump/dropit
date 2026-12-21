@@ -1,11 +1,11 @@
 import { WorkoutDetail } from '@/features/workout/workout-detail';
 import { WorkoutEditor } from '@/features/workout/workout-editor';
-import { api } from '@/lib/api';
 import { usePageMeta } from '@/hooks/use-page-meta';
+import { api } from '@/lib/api';
 import { useTranslation } from '@dropit/i18n';
 import { useQuery } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 export const Route = createFileRoute('/_home/workouts/$workoutId')({
   component: WorkoutDetailPage,

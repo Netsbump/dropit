@@ -1,4 +1,3 @@
-import { createFileRoute, redirect } from '@tanstack/react-router';
 import {
   Card,
   CardContent,
@@ -6,9 +5,10 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { XCircle } from 'lucide-react';
-import { useTranslation } from '@dropit/i18n';
 import { api } from '@/lib/api';
+import { useTranslation } from '@dropit/i18n';
+import { createFileRoute, redirect } from '@tanstack/react-router';
+import { XCircle } from 'lucide-react';
 
 export const Route = createFileRoute('/_auth/accept-invitation/$invitationId')({
   loader: async ({ params }) => {

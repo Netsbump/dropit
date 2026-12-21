@@ -3,8 +3,8 @@ import {
   UpdateAthleteTrainingSessionInput,
   UpdateTrainingSessionInput,
 } from '@dropit/schemas';
-import { TrainingSession } from '../../domain/training-session.entity';
 import { AthleteTrainingSession } from '../../domain/athlete-training-session.entity';
+import { TrainingSession } from '../../domain/training-session.entity';
 
 /**
  * Training Session Use Cases Port

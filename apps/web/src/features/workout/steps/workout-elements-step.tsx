@@ -1,4 +1,4 @@
-import { api } from '@/lib/api';
+import { CreationDialog } from '@/components/shared/creation-dialog';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
@@ -8,6 +8,7 @@ import {
   TooltipProvider,
   TooltipTrigger,
 } from '@/components/ui/tooltip';
+import { api } from '@/lib/api';
 import {
   DndContext,
   DragEndEvent,
@@ -18,18 +19,17 @@ import {
 } from '@dnd-kit/core';
 import { verticalListSortingStrategy } from '@dnd-kit/sortable';
 import { SortableContext } from '@dnd-kit/sortable';
+import { useTranslation } from '@dropit/i18n';
 import { WORKOUT_ELEMENT_TYPES } from '@dropit/schemas';
 import { createWorkoutSchema } from '@dropit/schemas';
-import { useTranslation } from '@dropit/i18n';
 import { useQuery, useQueryClient } from '@tanstack/react-query';
 import { Plus, Search } from 'lucide-react';
-import { UseFormReturn, useFieldArray } from 'react-hook-form';
 import { useState } from 'react';
+import { UseFormReturn, useFieldArray } from 'react-hook-form';
 import { z } from 'zod';
-import { SortableWorkoutElement } from '../sortable-workout-element';
-import { CreationDialog } from '@/components/shared/creation-dialog';
-import { ExerciseCreationForm } from '../../exercises/exercise-creation-form';
 import { ComplexCreationForm } from '../../complex/complex-creation-form';
+import { ExerciseCreationForm } from '../../exercises/exercise-creation-form';
+import { SortableWorkoutElement } from '../sortable-workout-element';
 
 // Importer le schéma étendu depuis le stepper parent
 const extendedWorkoutSchema = createWorkoutSchema.extend({

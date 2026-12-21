@@ -1,11 +1,11 @@
 import {
-  createParamDecorator,
   ExecutionContext,
   UnauthorizedException,
+  createParamDecorator,
 } from '@nestjs/common';
 import {
-  parseOrganizationId,
   type OrganizationId,
+  parseOrganizationId,
 } from '../../../../shared/kernel/identity';
 
 export const CurrentOrganization = createParamDecorator(

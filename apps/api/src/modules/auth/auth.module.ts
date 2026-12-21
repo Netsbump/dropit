@@ -1,68 +1,68 @@
+import { MikroOrmModule } from '@mikro-orm/nestjs';
 import type { MiddlewareConsumer, NestModule } from '@nestjs/common';
 import { Global, Module, RequestMethod, forwardRef } from '@nestjs/common';
 import { APP_GUARD } from '@nestjs/core';
-import { MikroOrmModule } from '@mikro-orm/nestjs';
 import { toNodeHandler } from 'better-auth/node';
 
 // Infrastructure
 import { BetterAuthAdapter } from './infrastructure/better-auth.adapter';
 import { AuthGuard } from './infrastructure/guards/auth.guard';
-import { SuperAdminGuard } from './infrastructure/guards/super-admin.guard';
 import { PermissionsGuard } from './infrastructure/guards/permissions.guard';
-import { MikroUserRepository } from './infrastructure/orm/mikro-user.repository';
-import { MikroOrganizationRepository } from './infrastructure/orm/mikro-organization.repository';
-import { MikroMemberRepository } from './infrastructure/orm/mikro-member.repository';
+import { SuperAdminGuard } from './infrastructure/guards/super-admin.guard';
 import { MikroInvitationRepository } from './infrastructure/orm/mikro-invitation.repository';
+import { MikroMemberRepository } from './infrastructure/orm/mikro-member.repository';
+import { MikroOrganizationRepository } from './infrastructure/orm/mikro-organization.repository';
+import { MikroUserRepository } from './infrastructure/orm/mikro-user.repository';
 
-// Application - Use Cases
-import { UserUseCases } from './application/user.use-cases';
-import { OrganizationUseCases } from './application/organization.use-cases';
 import { MemberUseCases } from './application/member.use-cases';
 import { OnboardingUseCases } from './application/onboarding.use-cases';
+import { OrganizationUseCases } from './application/organization.use-cases';
+// Application - Use Cases
+import { UserUseCases } from './application/user.use-cases';
 
-// Application - Ports
 import {
-  USER_REPO,
-  IUserRepository,
-} from './application/ports/user.repository.port';
+  IInvitationRepository,
+  INVITATION_REPO,
+} from './application/ports/invitation.repository.port';
+import { MEMBER_USE_CASES } from './application/ports/member-use-cases.port';
 import {
-  ORGANIZATION_REPO,
+  IMemberRepository,
+  MEMBER_REPO,
+} from './application/ports/member.repository.port';
+import { ONBOARDING_USE_CASES } from './application/ports/onboarding-use-cases.port';
+import { ORGANIZATION_USE_CASES } from './application/ports/organization-use-cases.port';
+import {
   IOrganizationRepository,
+  ORGANIZATION_REPO,
 } from './application/ports/organization.repository.port';
 import {
-  MEMBER_REPO,
-  IMemberRepository,
-} from './application/ports/member.repository.port';
-import {
-  INVITATION_REPO,
-  IInvitationRepository,
-} from './application/ports/invitation.repository.port';
-import {
-  USER_USE_CASES,
   IUserUseCases,
+  USER_USE_CASES,
 } from './application/ports/user-use-cases.port';
-import { MEMBER_USE_CASES } from './application/ports/member-use-cases.port';
-import { ORGANIZATION_USE_CASES } from './application/ports/organization-use-cases.port';
-import { ONBOARDING_USE_CASES } from './application/ports/onboarding-use-cases.port';
+// Application - Ports
+import {
+  IUserRepository,
+  USER_REPO,
+} from './application/ports/user.repository.port';
 
+import { User } from './domain/auth/user.entity';
+import { Invitation } from './domain/organization/invitation.entity';
+import { Member } from './domain/organization/member.entity';
 // Domain - Entities
 import { Organization } from './domain/organization/organization.entity';
-import { Member } from './domain/organization/member.entity';
-import { Invitation } from './domain/organization/invitation.entity';
-import { User } from './domain/auth/user.entity';
 
+import { OnboardingController } from './interface/controllers/onboarding.controller';
 // Interface
 import { UserController } from './interface/controllers/user.controller';
-import { OnboardingController } from './interface/controllers/onboarding.controller';
 
-// External modules
-import { NotificationModule } from '../notification/notification.module';
+import { AthletesModule } from '../athletes/athletes.module';
+import { InvitationsModule } from '../invitations/invitations.module';
 import {
   INotificationUseCases,
   NOTIFICATION_USE_CASES,
 } from '../notification/application/ports/inbound/notification-use-cases.port';
-import { InvitationsModule } from '../invitations/invitations.module';
-import { AthletesModule } from '../athletes/athletes.module';
+// External modules
+import { NotificationModule } from '../notification/notification.module';
 
 /**
  * AuthModule - Main authentication and identity module

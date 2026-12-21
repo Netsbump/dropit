@@ -1,5 +1,5 @@
-import { Workout } from '../../domain/workout.entity';
 import { CoachFilterConditions } from '../../../auth/application/ports/member.repository.port';
+import { Workout } from '../../domain/workout.entity';
 
 export const WORKOUT_REPO = 'WORKOUT_REPO';
 

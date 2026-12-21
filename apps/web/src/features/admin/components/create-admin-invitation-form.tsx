@@ -1,4 +1,3 @@
-import { Input } from '@/components/ui/input';
 import {
   Form,
   FormControl,
@@ -7,6 +6,7 @@ import {
   FormLabel,
   FormMessage,
 } from '@/components/ui/form';
+import { Input } from '@/components/ui/input';
 import {
   Select,
   SelectContent,
@@ -14,12 +14,12 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { zodResolver } from '@hookform/resolvers/zod';
 import { useTranslation } from '@dropit/i18n';
 import {
-  createAdminInvitationSchema,
   type InvitableOrganizationRole,
+  createAdminInvitationSchema,
 } from '@dropit/schemas';
+import { zodResolver } from '@hookform/resolvers/zod';
 import type { ReactNode } from 'react';
 import { ControllerRenderProps, useForm } from 'react-hook-form';
 import { z } from 'zod';

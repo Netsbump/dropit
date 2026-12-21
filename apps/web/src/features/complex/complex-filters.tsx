@@ -8,8 +8,8 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { Separator } from '@/components/ui/separator';
-import { ComplexCategoryDto } from '@dropit/schemas';
 import { useTranslation } from '@dropit/i18n';
+import { ComplexCategoryDto } from '@dropit/schemas';
 import { Search } from 'lucide-react';
 
 interface ComplexFiltersProps {

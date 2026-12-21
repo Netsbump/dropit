@@ -1,6 +1,6 @@
 import { PersonalRecordEntity } from '../../../database/entities/personal-record.entity';
-import { PersonalRecord } from '../../domain/personal-record';
 import { parseAthleteId } from '../../domain/athlete-id';
+import { PersonalRecord } from '../../domain/personal-record';
 import { parsePersonalRecordId } from '../../domain/personal-record-id';
 
 export const toPersonalRecordDomain = (

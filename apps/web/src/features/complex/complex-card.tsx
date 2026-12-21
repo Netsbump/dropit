@@ -8,9 +8,9 @@ import {
   DropdownMenuLabel,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
+import { getCategoryBadgeVariant } from '@/utils';
 import { ComplexDto } from '@dropit/schemas';
 import { MoreHorizontal } from 'lucide-react';
-import { getCategoryBadgeVariant } from '@/utils';
 
 interface ComplexCardProps {
   complex: ComplexDto;

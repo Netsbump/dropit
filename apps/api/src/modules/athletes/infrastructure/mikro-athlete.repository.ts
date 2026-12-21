@@ -14,14 +14,14 @@ import { CompetitorStatusEntity } from '../../database/entities/competitor-statu
 import { PersonalRecordEntity } from '../../database/entities/personal-record.entity';
 import { PhysicalMetricEntity } from '../../database/entities/physical-metric.entity';
 import { AthleteProfileAlreadyExistsError } from '../application/errors/athlete.errors';
-import {
-  IAthleteReadRepository,
-  IAthleteRepository,
-} from '../application/ports/out/athlete.repository.port';
 import type {
   AthleteDetailsReadModel,
   PaginatedAthleteDetailsReadModel,
 } from '../application/models/athlete-details.read-model';
+import {
+  IAthleteReadRepository,
+  IAthleteRepository,
+} from '../application/ports/out/athlete.repository.port';
 import { Athlete } from '../domain/athlete';
 import type { AthleteId } from '../domain/athlete-id';
 import {

@@ -1,7 +1,7 @@
 import {
   GLOBAL_ROLE,
-  ORGANIZATION_ROLE,
   type GlobalRole,
+  ORGANIZATION_ROLE,
   type OrganizationRole,
 } from '@dropit/schemas';
 

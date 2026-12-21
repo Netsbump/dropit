@@ -1,9 +1,9 @@
+import { Steps } from '@/components/ui/steps';
 import { WorkoutCreationStepper } from '@/features/workout/workout-creation-stepper';
 import { workoutCreationSteps } from '@/features/workout/workout-creation-steps';
-import { api } from '@/lib/api';
-import { Steps } from '@/components/ui/steps';
-import { useToast } from '@/hooks/use-toast';
 import { usePageMeta } from '@/hooks/use-page-meta';
+import { useToast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
 import { CreateWorkoutInput } from '@dropit/schemas';
 import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { createFileRoute } from '@tanstack/react-router';

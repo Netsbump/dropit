@@ -1,6 +1,6 @@
 import { CompetitorStatusEntity } from '../../../database/entities/competitor-status.entity';
-import { CompetitorStatus } from '../../domain/competitor-status';
 import { parseAthleteId } from '../../domain/athlete-id';
+import { CompetitorStatus } from '../../domain/competitor-status';
 import { parseCompetitorStatusId } from '../../domain/competitor-status-id';
 
 export const toCompetitorStatusDomain = (

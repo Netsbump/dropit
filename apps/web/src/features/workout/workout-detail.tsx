@@ -1,7 +1,7 @@
-import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
+import { cn } from '@/lib/utils';
 import { WORKOUT_ELEMENT_TYPES, WorkoutDto } from '@dropit/schemas';
 import { Pencil } from 'lucide-react';
 

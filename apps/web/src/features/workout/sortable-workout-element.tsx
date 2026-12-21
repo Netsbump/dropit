@@ -8,7 +8,6 @@ import {
   FormLabel,
 } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
-import { Textarea } from '@/components/ui/textarea';
 import {
   Select,
   SelectContent,
@@ -16,18 +15,19 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
+import { Textarea } from '@/components/ui/textarea';
 import { useSortable } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
+import { useTranslation } from '@dropit/i18n';
 import {
+  BlockConfigDto,
   ComplexDto,
   ExerciseDto,
   createWorkoutSchema,
-  BlockConfigDto,
 } from '@dropit/schemas';
-import { GripVertical, Trash2, Plus, X } from 'lucide-react';
+import { GripVertical, Plus, Trash2, X } from 'lucide-react';
 import { Control, useFormContext } from 'react-hook-form';
 import { z } from 'zod';
-import { useTranslation } from '@dropit/i18n';
 
 // Définir le schéma étendu pour le formulaire qui inclut le champ session d'entrainement
 const extendedWorkoutSchema = createWorkoutSchema.extend({

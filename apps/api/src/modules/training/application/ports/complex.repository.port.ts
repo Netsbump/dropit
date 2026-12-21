@@ -1,5 +1,5 @@
-import { Complex } from '../../domain/complex.entity';
 import { CoachFilterConditions } from '../../../auth/application/ports/member.repository.port';
+import { Complex } from '../../domain/complex.entity';
 
 export const COMPLEX_REPO = Symbol('COMPLEX_REPO');
 

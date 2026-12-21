@@ -1,7 +1,7 @@
 import {
-  userSchema,
-  updateUserSchema,
   deleteUserSchema,
+  updateUserSchema,
+  userSchema,
 } from '@dropit/schemas';
 import { z } from 'zod';
 

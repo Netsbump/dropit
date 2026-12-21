@@ -9,11 +9,11 @@ import {
   IEmailChannel,
 } from './channels/email/email-channel.port';
 import {
-  PUSH_CHANNEL_PORT,
   IPushChannel,
+  PUSH_CHANNEL_PORT,
 } from './channels/push/push-channel.port';
-import { SMS_CHANNEL_PORT, ISmsChannel } from './channels/sms/sms-channel.port';
-import { Transport, TRANSPORT } from './notification.types';
+import { ISmsChannel, SMS_CHANNEL_PORT } from './channels/sms/sms-channel.port';
+import { TRANSPORT, Transport } from './notification.types';
 
 /**
  * Notification Adapter

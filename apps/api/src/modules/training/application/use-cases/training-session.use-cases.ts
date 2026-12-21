@@ -1,27 +1,27 @@
-import { ITrainingSessionRepository } from '../ports/training-session.repository.port';
-import { IOrganizationUseCases } from '../../../auth/application/ports/organization-use-cases.port';
 import {
   CreateTrainingSessionInput,
   UpdateAthleteTrainingSessionInput,
   UpdateTrainingSessionInput,
 } from '@dropit/schemas';
-import { TrainingSession } from '../../domain/training-session.entity';
-import { AthleteTrainingSession } from '../../domain/athlete-training-session.entity';
-import { IAthleteTrainingSessionRepository } from '../ports/athlete-training-session.repository.port';
 import { IAthleteRepository } from '../../../athletes/application/ports/out/athlete.repository.port';
 import { parseAthleteId } from '../../../athletes/domain/athlete-id';
 import { toAthleteEntityReference } from '../../../athletes/infrastructure/mappers/athlete.mapper';
-import { IWorkoutRepository } from '../ports/workout.repository.port';
 import { IMemberUseCases } from '../../../auth/application/ports/member-use-cases.port';
-import { ITrainingSessionUseCases } from '../ports/training-session-use-cases.port';
+import { IOrganizationUseCases } from '../../../auth/application/ports/organization-use-cases.port';
+import { AthleteTrainingSession } from '../../domain/athlete-training-session.entity';
+import { TrainingSession } from '../../domain/training-session.entity';
 import {
-  TrainingSessionNotFoundException,
-  TrainingSessionAccessDeniedException,
   AthleteNotFoundException,
-  WorkoutNotFoundException,
   AthletesNotInOrganizationException,
+  TrainingSessionAccessDeniedException,
+  TrainingSessionNotFoundException,
   TrainingSessionValidationException,
+  WorkoutNotFoundException,
 } from '../exceptions/training-session.exceptions';
+import { IAthleteTrainingSessionRepository } from '../ports/athlete-training-session.repository.port';
+import { ITrainingSessionUseCases } from '../ports/training-session-use-cases.port';
+import { ITrainingSessionRepository } from '../ports/training-session.repository.port';
+import { IWorkoutRepository } from '../ports/workout.repository.port';
 
 /**
  * Training Session Use Cases Implementation

@@ -1,9 +1,9 @@
-import { createLazyFileRoute } from '@tanstack/react-router';
-import { useTranslation } from '@dropit/i18n';
-import { useAuthRedirect } from '@/features/auth/use-auth-redirect';
-import { LoginAdminForm } from '@/features/auth/login-admin-form';
 import { AuthFormHeader } from '@/features/auth/auth-form-header';
 import { AuthLayout } from '@/features/auth/auth-layout';
+import { LoginAdminForm } from '@/features/auth/login-admin-form';
+import { useAuthRedirect } from '@/features/auth/use-auth-redirect';
+import { useTranslation } from '@dropit/i18n';
+import { createLazyFileRoute } from '@tanstack/react-router';
 
 export const Route = createLazyFileRoute('/_auth/login/admin')({
   component: Login,

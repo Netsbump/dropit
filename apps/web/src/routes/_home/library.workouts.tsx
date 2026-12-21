@@ -1,14 +1,14 @@
-import { WorkoutFilters } from '@/features/workout/workout-filters';
-import { WorkoutGrid } from '@/features/workout/workout-grid';
-import { api } from '@/lib/api';
 import { HeroCard } from '@/components/ui/hero-card';
 import { ScrollArea } from '@/components/ui/scroll-area';
+import { WorkoutFilters } from '@/features/workout/workout-filters';
+import { WorkoutGrid } from '@/features/workout/workout-grid';
+import { usePageMeta } from '@/hooks/use-page-meta';
+import { api } from '@/lib/api';
 import { useTranslation } from '@dropit/i18n';
 import { useQuery } from '@tanstack/react-query';
 import { Outlet, createFileRoute, useMatches } from '@tanstack/react-router';
-import { useState, useEffect } from 'react';
-import { usePageMeta } from '@/hooks/use-page-meta';
 import { Layers } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 export const Route = createFileRoute('/_home/library/workouts')({
   component: WorkoutPage,

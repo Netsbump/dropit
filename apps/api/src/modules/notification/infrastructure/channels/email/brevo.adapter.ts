@@ -1,7 +1,7 @@
-import { Injectable } from '@nestjs/common';
 import * as SibApiV3Sdk from '@getbrevo/brevo';
-import { EmailData, IEmailTransport } from './email-channel.port';
+import { Injectable } from '@nestjs/common';
 import { EmailSendFailedException } from '../../exceptions/infrastructure.exceptions';
+import { EmailData, IEmailTransport } from './email-channel.port';
 
 /**
  * Brevo Email Adapter (Production)

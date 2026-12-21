@@ -1,5 +1,5 @@
-import { Outlet, createRootRoute } from '@tanstack/react-router';
 import { Toaster } from '@/components/ui/toaster';
+import { Outlet, createRootRoute } from '@tanstack/react-router';
 //import { TanStackRouterDevtools } from '@tanstack/router-devtools';
 
 // Root route definition

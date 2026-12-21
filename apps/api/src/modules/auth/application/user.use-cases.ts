@@ -1,6 +1,6 @@
 import { User } from '../domain/auth/user.entity';
-import { IUserRepository } from './ports/user.repository.port';
 import { IUserUseCases } from './ports/user-use-cases.port';
+import { IUserRepository } from './ports/user.repository.port';
 
 export class UserUseCases implements IUserUseCases {
   constructor(private readonly userRepository: IUserRepository) {}

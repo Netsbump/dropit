@@ -1,8 +1,8 @@
-import { EntityManager } from '@mikro-orm/core';
-import { Organization } from '../modules/auth/domain/organization/organization.entity';
-import { Member } from '../modules/auth/domain/organization/member.entity';
-import { User } from '../modules/auth/domain/auth/user.entity';
 import { ORGANIZATION_ROLE, type OrganizationRole } from '@dropit/schemas';
+import { EntityManager } from '@mikro-orm/core';
+import { User } from '../modules/auth/domain/auth/user.entity';
+import { Member } from '../modules/auth/domain/organization/member.entity';
+import { Organization } from '../modules/auth/domain/organization/organization.entity';
 
 const ORG_SLUG = 'halterophilie-club';
 

@@ -1,5 +1,5 @@
-import { Check, Entity, PrimaryKey, Property, Unique } from '@mikro-orm/core';
 import { GLOBAL_ROLE, type GlobalRole } from '@dropit/schemas';
+import { Check, Entity, PrimaryKey, Property, Unique } from '@mikro-orm/core';
 
 /**
  * Store user information

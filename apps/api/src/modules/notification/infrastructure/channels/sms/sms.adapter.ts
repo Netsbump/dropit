@@ -1,5 +1,5 @@
-import { NotificationServiceNotConfiguredException } from '../../exceptions/infrastructure.exceptions';
 import { NotificationRequest } from '../../../application/ports/outbound/notification.port';
+import { NotificationServiceNotConfiguredException } from '../../exceptions/infrastructure.exceptions';
 import { ISmsChannel } from './sms-channel.port';
 
 export class SmsAdapter implements ISmsChannel {

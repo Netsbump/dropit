@@ -1,17 +1,17 @@
+import athleteImage from '@/assets/images/hero-pages/199306.svg';
+import complexImage from '@/assets/images/hero-pages/199307.svg';
+import exerciseImage from '@/assets/images/hero-pages/199308.svg';
+import workoutImage from '@/assets/images/hero-pages/199309.svg';
 import { cn } from '@/lib/utils';
 import {
   Dumbbell,
   Library,
-  Zap,
-  Users,
-  Play,
   type LucideIcon,
+  Play,
+  Users,
+  Zap,
 } from 'lucide-react';
 import { Button } from './button';
-import workoutImage from '@/assets/images/hero-pages/199309.svg';
-import complexImage from '@/assets/images/hero-pages/199307.svg';
-import exerciseImage from '@/assets/images/hero-pages/199308.svg';
-import athleteImage from '@/assets/images/hero-pages/199306.svg';
 
 const variantConfig = {
   workout: {

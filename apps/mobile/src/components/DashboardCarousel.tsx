@@ -1,3 +1,4 @@
+import { Image } from 'expo-image';
 import React, { useRef, useState } from 'react';
 import {
   FlatList,
@@ -7,10 +8,9 @@ import {
   Pressable,
   StyleSheet,
   Text,
-  useWindowDimensions,
   View,
+  useWindowDimensions,
 } from 'react-native';
-import { Image } from 'expo-image';
 
 const CARD_SPACING = -18;
 

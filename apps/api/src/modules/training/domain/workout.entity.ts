@@ -6,10 +6,10 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
+import { User } from '../../auth/domain/auth/user.entity';
 import { TrainingSession } from './training-session.entity';
 import { WorkoutCategory } from './workout-category.entity';
 import { WorkoutElement } from './workout-element.entity';
-import { User } from '../../auth/domain/auth/user.entity';
 
 @Entity()
 export class Workout {

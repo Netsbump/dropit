@@ -1,7 +1,7 @@
 import { EntityManager, EntityRepository } from '@mikro-orm/core';
 import { Injectable } from '@nestjs/common';
-import { User } from '../../domain/auth/user.entity';
 import { IUserRepository } from '../../application/ports/user.repository.port';
+import { User } from '../../domain/auth/user.entity';
 
 @Injectable()
 export class MikroUserRepository

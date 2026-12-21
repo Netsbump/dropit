@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
 import {
-  View,
+  ActivityIndicator,
+  Alert,
+  Pressable,
   Text,
   TextInput,
-  Pressable,
-  Alert,
-  ActivityIndicator,
+  View,
 } from 'react-native';
 import { authClient } from '../lib/auth-client';
 import { loginStyles } from './loginStyles';

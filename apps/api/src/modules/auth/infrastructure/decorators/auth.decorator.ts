@@ -5,7 +5,7 @@ import {
   createParamDecorator,
 } from '@nestjs/common';
 import type { User } from 'better-auth';
-import { parseUserId, type UserId } from '../../../../shared/kernel/identity';
+import { type UserId, parseUserId } from '../../../../shared/kernel/identity';
 
 export type AuthenticatedUser = Omit<User, 'id'> & {
   id: UserId;

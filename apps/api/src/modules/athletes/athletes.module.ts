@@ -8,10 +8,10 @@ import { PhysicalMetricEntity } from '../database/entities/physical-metric.entit
 import { Exercise } from '../training/domain/exercise.entity';
 
 import { ATHLETE_COMPETITION_STATUS } from './application/ports/in/athlete-competition-status.port';
+import { ATHLETE_INVITATION_CREATION } from './application/ports/in/athlete-invitation-creation.port';
 import { ATHLETE_PERSONAL_RECORDS } from './application/ports/in/athlete-personal-records.port';
 import { ATHLETE_PHYSICAL_METRICS } from './application/ports/in/athlete-physical-metrics.port';
 import { ATHLETE_PROFILES } from './application/ports/in/athlete-profiles.port';
-import { ATHLETE_INVITATION_CREATION } from './application/ports/in/athlete-invitation-creation.port';
 
 // ports (symboles)
 import {

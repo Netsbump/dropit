@@ -1,17 +1,17 @@
-import {
-  IAthleteAccessPolicy,
-  type AssertCanManageOwnAthleteParams,
-  type AssertCanViewAthleteParams,
-} from './athlete-access-policy.interface';
-import { IOrganizationMembership } from '../ports/out/organization-membership.port';
-import {
-  AthleteAccessDeniedError,
-  UserDoesNotBelongToOrganizationError,
-} from '../errors/athlete.errors';
 import type {
   OrganizationId,
   UserId,
 } from '../../../../shared/kernel/identity';
+import {
+  AthleteAccessDeniedError,
+  UserDoesNotBelongToOrganizationError,
+} from '../errors/athlete.errors';
+import { IOrganizationMembership } from '../ports/out/organization-membership.port';
+import {
+  type AssertCanManageOwnAthleteParams,
+  type AssertCanViewAthleteParams,
+  IAthleteAccessPolicy,
+} from './athlete-access-policy.interface';
 
 export class AthleteAccessPolicy implements IAthleteAccessPolicy {
   constructor(

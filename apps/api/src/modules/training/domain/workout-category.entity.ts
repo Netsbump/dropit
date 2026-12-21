@@ -6,8 +6,8 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
-import { Workout } from './workout.entity';
 import { User } from '../../auth/domain/auth/user.entity';
+import { Workout } from './workout.entity';
 
 @Entity()
 export class WorkoutCategory {

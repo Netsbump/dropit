@@ -1,12 +1,12 @@
 import { parseUserId } from '../../../shared/kernel/identity';
 import { IMemberRepository } from '../../auth/application/ports/member.repository.port';
 import { IUserUseCases } from '../../auth/application/ports/user-use-cases.port';
-import type { IInvitationAthleteCreation } from './ports/out/invitation-athlete-creation.port';
 import { IInvitationRecipientService } from './ports/invitation-recipient.port';
 import {
   InvitationNotificationContext,
   InvitationRecipientProfile,
 } from './ports/invitation-use-cases.port';
+import type { IInvitationAthleteCreation } from './ports/out/invitation-athlete-creation.port';
 
 export class InvitationRecipientService implements IInvitationRecipientService {
   constructor(

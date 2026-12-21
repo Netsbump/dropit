@@ -1,28 +1,28 @@
-import { forwardRef, Module } from '@nestjs/common';
-import { AuthModule } from '../auth/auth.module';
+import { Module, forwardRef } from '@nestjs/common';
 import { AthletesModule } from '../athletes/athletes.module';
 import {
-  MEMBER_REPO,
   IMemberRepository,
+  MEMBER_REPO,
 } from '../auth/application/ports/member.repository.port';
 import {
-  USER_USE_CASES,
   IUserUseCases,
+  USER_USE_CASES,
 } from '../auth/application/ports/user-use-cases.port';
-import { InvitationUseCases } from './application/invitation.use-cases';
+import { AuthModule } from '../auth/auth.module';
 import { InvitationRecipientService } from './application/invitation-recipient.service';
-import { INVITATION_USE_CASES } from './application/ports/invitation-use-cases.port';
+import { InvitationUseCases } from './application/invitation.use-cases';
 import {
-  INVITATION_AUTH_PROVIDER,
   IInvitationAuthProvider,
+  INVITATION_AUTH_PROVIDER,
 } from './application/ports/invitation-auth-provider.port';
 import {
-  INVITATION_RECIPIENT_SERVICE,
   IInvitationRecipientService,
+  INVITATION_RECIPIENT_SERVICE,
 } from './application/ports/invitation-recipient.port';
+import { INVITATION_USE_CASES } from './application/ports/invitation-use-cases.port';
 import {
-  INVITATION_ATHLETE_CREATION,
   IInvitationAthleteCreation,
+  INVITATION_ATHLETE_CREATION,
 } from './application/ports/out/invitation-athlete-creation.port';
 import { AthleteInvitationCreationAdapter } from './infrastructure/athlete-invitation-creation.adapter';
 import { BetterAuthInvitationProviderAdapter } from './infrastructure/better-auth-invitation-provider.adapter';

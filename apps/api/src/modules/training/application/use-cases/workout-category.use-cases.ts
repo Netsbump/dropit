@@ -1,17 +1,17 @@
-import { IWorkoutCategoryRepository } from '../ports/workout-category.repository.port';
-import { IMemberUseCases } from '../../../auth/application/ports/member-use-cases.port';
-import { IUserUseCases } from '../../../auth/application/ports/user-use-cases.port';
 import {
   CreateWorkoutCategoryInput,
   UpdateWorkoutCategoryInput,
 } from '@dropit/schemas';
+import { IMemberUseCases } from '../../../auth/application/ports/member-use-cases.port';
+import { IUserUseCases } from '../../../auth/application/ports/user-use-cases.port';
 import { WorkoutCategory } from '../../domain/workout-category.entity';
-import { IWorkoutCategoryUseCases } from '../ports/workout-category-use-cases.port';
 import {
-  WorkoutCategoryNotFoundException,
   WorkoutCategoryAccessDeniedException,
+  WorkoutCategoryNotFoundException,
   WorkoutCategoryValidationException,
 } from '../exceptions/workout-category.exceptions';
+import { IWorkoutCategoryUseCases } from '../ports/workout-category-use-cases.port';
+import { IWorkoutCategoryRepository } from '../ports/workout-category.repository.port';
 
 /**
  * Workout Category Use Cases Implementation

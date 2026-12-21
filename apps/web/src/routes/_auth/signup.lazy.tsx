@@ -1,8 +1,8 @@
-import { createLazyFileRoute, useNavigate } from '@tanstack/react-router';
-import { useTranslation } from '@dropit/i18n';
-import { SignupForm } from '@/features/auth/signup-form';
 import { AuthFormHeader } from '@/features/auth/auth-form-header';
 import { AuthLayout } from '@/features/auth/auth-layout';
+import { SignupForm } from '@/features/auth/signup-form';
+import { useTranslation } from '@dropit/i18n';
+import { createLazyFileRoute, useNavigate } from '@tanstack/react-router';
 
 export const Route = createLazyFileRoute('/_auth/signup')({
   component: Signup,

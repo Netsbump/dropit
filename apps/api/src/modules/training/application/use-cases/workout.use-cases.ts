@@ -1,7 +1,11 @@
 import { CreateWorkoutInput, UpdateWorkoutInput } from '@dropit/schemas';
+import { IAthleteRepository } from '../../../athletes/application/ports/out/athlete.repository.port';
 import type { Athlete } from '../../../athletes/domain/athlete';
 import { parseAthleteId } from '../../../athletes/domain/athlete-id';
 import { toAthleteEntityReference } from '../../../athletes/infrastructure/mappers/athlete.mapper';
+import { IMemberUseCases } from '../../../auth/application/ports/member-use-cases.port';
+import { IOrganizationUseCases } from '../../../auth/application/ports/organization-use-cases.port';
+import { IUserUseCases } from '../../../auth/application/ports/user-use-cases.port';
 import { AthleteTrainingSession } from '../../domain/athlete-training-session.entity';
 import { TrainingSession } from '../../domain/training-session.entity';
 import {
@@ -9,27 +13,23 @@ import {
   WorkoutElement,
 } from '../../domain/workout-element.entity';
 import { Workout } from '../../domain/workout.entity';
-import { IWorkoutRepository } from '../ports/workout.repository.port';
-import { IMemberUseCases } from '../../../auth/application/ports/member-use-cases.port';
-import { IUserUseCases } from '../../../auth/application/ports/user-use-cases.port';
-import { IOrganizationUseCases } from '../../../auth/application/ports/organization-use-cases.port';
-import { IWorkoutCategoryRepository } from '../ports/workout-category.repository.port';
-import { IExerciseRepository } from '../ports/exercise.repository.port';
-import { IComplexRepository } from '../ports/complex.repository.port';
-import { IWorkoutElementRepository } from '../ports/workout-element.repository.port';
-import { IAthleteRepository } from '../../../athletes/application/ports/out/athlete.repository.port';
-import { ITrainingSessionRepository } from '../ports/training-session.repository.port';
-import { IAthleteTrainingSessionRepository } from '../ports/athlete-training-session.repository.port';
-import { IWorkoutUseCases } from '../ports/workout-use-cases.port';
 import {
+  AthleteNotFoundException,
+  ComplexNotFoundException,
+  ExerciseNotFoundException,
   WorkoutAccessDeniedException,
+  WorkoutCategoryNotFoundException,
   WorkoutNotFoundException,
   WorkoutValidationException,
-  WorkoutCategoryNotFoundException,
-  ExerciseNotFoundException,
-  ComplexNotFoundException,
-  AthleteNotFoundException,
 } from '../exceptions/workout.exceptions';
+import { IAthleteTrainingSessionRepository } from '../ports/athlete-training-session.repository.port';
+import { IComplexRepository } from '../ports/complex.repository.port';
+import { IExerciseRepository } from '../ports/exercise.repository.port';
+import { ITrainingSessionRepository } from '../ports/training-session.repository.port';
+import { IWorkoutCategoryRepository } from '../ports/workout-category.repository.port';
+import { IWorkoutElementRepository } from '../ports/workout-element.repository.port';
+import { IWorkoutUseCases } from '../ports/workout-use-cases.port';
+import { IWorkoutRepository } from '../ports/workout.repository.port';
 
 /**
  * Workout Use Cases Implementation

@@ -1,10 +1,10 @@
-import { IMemberUseCases } from '../../auth/application/ports/member-use-cases.port';
-import { IOrganizationMembership } from '../application/ports/out/organization-membership.port';
 import {
-  parseUserId,
   type OrganizationId,
   type UserId,
+  parseUserId,
 } from '../../../shared/kernel/identity';
+import { IMemberUseCases } from '../../auth/application/ports/member-use-cases.port';
+import { IOrganizationMembership } from '../application/ports/out/organization-membership.port';
 
 export class AuthOrganizationMembershipAdapter
   implements IOrganizationMembership

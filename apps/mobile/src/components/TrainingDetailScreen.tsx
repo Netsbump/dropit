@@ -1,16 +1,16 @@
-import React, { useRef, useState, useEffect } from 'react';
-import {
-  View,
-  Text,
-  Pressable,
-  StyleSheet,
-  ScrollView,
-  Alert,
-} from 'react-native';
+import type { WorkoutDto } from '@dropit/schemas';
 import { StatusBar } from 'expo-status-bar';
 import { ChevronLeft, Play, RotateCcw } from 'lucide-react-native';
+import React, { useRef, useState, useEffect } from 'react';
+import {
+  Alert,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import Svg, { Circle } from 'react-native-svg';
-import type { WorkoutDto } from '@dropit/schemas';
 
 interface TrainingDetailScreenProps {
   onBack: () => void;

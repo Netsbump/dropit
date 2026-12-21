@@ -1,8 +1,8 @@
 import {
   createTrainingSessionSchema,
+  dateRangeFilterSchema,
   trainingSessionSchema,
   updateTrainingSessionSchema,
-  dateRangeFilterSchema,
 } from '@dropit/schemas';
 import { z } from 'zod';
 

@@ -1,20 +1,20 @@
 import { Module } from '@nestjs/common';
-import { NotificationUseCase } from './application/use-cases/notification.use-cases';
+import { config } from '../../config/env.config';
 import { NOTIFICATION_USE_CASES } from './application/ports/inbound/notification-use-cases.port';
 import {
   type INotificationPort,
   NOTIFICATION_PORT,
 } from './application/ports/outbound/notification.port';
+import { NotificationUseCase } from './application/use-cases/notification.use-cases';
 import { NotificationAdapter } from './infrastructure/notification.adapter';
-import { config } from '../../config/env.config';
 
+import { BrevoAdapter } from './infrastructure/channels/email/brevo.adapter';
 // Email channel
 import {
   EMAIL_CHANNEL_PORT,
   EMAIL_TRANSPORT,
   IEmailTransport,
 } from './infrastructure/channels/email/email-channel.port';
-import { BrevoAdapter } from './infrastructure/channels/email/brevo.adapter';
 import { EmailAdapter } from './infrastructure/channels/email/email.adapter';
 import { MaildevAdapter } from './infrastructure/channels/email/maildev.adapter';
 

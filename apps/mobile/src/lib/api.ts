@@ -1,6 +1,6 @@
 import { apiContract } from '@dropit/contract';
-import { initClient } from '@ts-rest/core';
 import AsyncStorage from '@react-native-async-storage/async-storage';
+import { initClient } from '@ts-rest/core';
 
 // Client API pour React Native avec gestion du Bearer token
 export const api = initClient(apiContract, {

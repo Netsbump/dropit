@@ -17,9 +17,9 @@ import { parseAthleteId } from '../domain/athlete-id';
 import { parsePersonalRecordId } from '../domain/personal-record-id';
 import { AthleteExceptionFilter } from './athlete-exception.filter';
 import {
-  toPersonalRecordRequest,
   toPersonalRecordDto,
   toPersonalRecordDtoList,
+  toPersonalRecordRequest,
 } from './mappers/personal-record.mapper';
 
 const c = personalRecordContract;

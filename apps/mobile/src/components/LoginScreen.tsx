@@ -1,13 +1,13 @@
+import { StatusBar } from 'expo-status-bar';
 import React, { useState } from 'react';
 import {
-  View,
-  Text,
-  StyleSheet,
   KeyboardAvoidingView,
   Platform,
   ScrollView,
+  StyleSheet,
+  Text,
+  View,
 } from 'react-native';
-import { StatusBar } from 'expo-status-bar';
 import LoginEmailStep from './LoginEmailStep';
 import LoginOtpStep from './LoginOtpStep';
 

@@ -1,8 +1,8 @@
 import { EntityManager, EntityRepository } from '@mikro-orm/core';
-import { ExerciseCategory } from '../domain/exercise-category.entity';
-import { IExerciseCategoryRepository } from '../application/ports/exercise-category.repository.port';
 import { Injectable } from '@nestjs/common';
 import { CoachFilterConditions } from '../../auth/application/ports/member.repository.port';
+import { IExerciseCategoryRepository } from '../application/ports/exercise-category.repository.port';
+import { ExerciseCategory } from '../domain/exercise-category.entity';
 
 @Injectable()
 export class MikroExerciseCategoryRepository

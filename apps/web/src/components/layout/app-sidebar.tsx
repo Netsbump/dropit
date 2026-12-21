@@ -1,17 +1,17 @@
-import { authClient } from '@/lib/auth-client';
-import { useToast } from '@/hooks/use-toast';
 import { useCanSeeAdminLink } from '@/features/auth/use-can-see-admin-link';
 import { useCanSeeAthletesLink } from '@/features/auth/use-can-see-athletes-link';
+import { useToast } from '@/hooks/use-toast';
+import { authClient } from '@/lib/auth-client';
 import { useTranslation } from '@dropit/i18n';
 import { useQueryClient } from '@tanstack/react-query';
 import { Link, useMatches, useNavigate } from '@tanstack/react-router';
 import {
   BicepsFlexed,
+  BookOpen,
   Calendar,
+  CircleQuestionMark,
   GraduationCap,
   Home,
-  BookOpen,
-  CircleQuestionMark,
   LogOut,
   Shield,
 } from 'lucide-react';

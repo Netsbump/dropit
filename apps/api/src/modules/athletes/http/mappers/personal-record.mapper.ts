@@ -2,8 +2,8 @@ import type {
   CreatePersonalRecordInput,
   PersonalRecordDto,
 } from '@dropit/schemas';
-import { parseAthleteId } from '../../domain/athlete-id';
 import type { PersonalRecordRequest } from '../../application/models/personal-record-request';
+import { parseAthleteId } from '../../domain/athlete-id';
 import { PersonalRecord } from '../../domain/personal-record';
 import { generatePersonalRecordId } from '../../domain/personal-record-id';
 
