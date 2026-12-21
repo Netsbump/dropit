@@ -1,16 +1,16 @@
+import { organizationRoleSchema } from '@dropit/schemas';
+import { EntityManager } from '@mikro-orm/core';
 import {
   CanActivate,
   ExecutionContext,
-  Injectable,
   ForbiddenException,
+  Injectable,
 } from '@nestjs/common';
 import { Reflector } from '@nestjs/core';
-import { EntityManager } from '@mikro-orm/core';
 import { Member } from '../../domain/organization/member.entity';
+import { hasPermission } from '../../permissions.config';
 import type { AuthenticatedUser } from '../decorators/auth.decorator';
 import { NO_ORGANIZATION } from '../decorators/permissions.decorator';
-import { hasPermission } from '../../permissions.config';
-import { organizationRoleSchema } from '@dropit/schemas';
 
 @Injectable()
 export class PermissionsGuard implements CanActivate {

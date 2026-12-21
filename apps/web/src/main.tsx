@@ -1,10 +1,10 @@
+import '@dropit/i18n';
 import { QueryClient, QueryClientProvider } from '@tanstack/react-query';
 import { RouterProvider, createRouter } from '@tanstack/react-router';
 import React from 'react';
 import ReactDOM from 'react-dom/client';
 import './index.css';
 import { routeTree } from './routeTree.gen';
-import '@dropit/i18n';
 
 const queryClient = new QueryClient({
   defaultOptions: {

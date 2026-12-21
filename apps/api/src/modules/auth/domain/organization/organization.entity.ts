@@ -1,12 +1,12 @@
 import {
+  Collection,
   Entity,
+  OneToMany,
   PrimaryKey,
   Property,
-  OneToMany,
-  Collection,
 } from '@mikro-orm/core';
-import { Member } from './member.entity';
 import { Invitation } from './invitation.entity';
+import { Member } from './member.entity';
 
 /**
  * Store organization information

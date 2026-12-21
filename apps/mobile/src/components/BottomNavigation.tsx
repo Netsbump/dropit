@@ -1,6 +1,6 @@
+import { Dumbbell, Notebook, User } from 'lucide-react-native';
 import React from 'react';
-import { View, Pressable, StyleSheet } from 'react-native';
-import { Notebook, User, Dumbbell } from 'lucide-react-native';
+import { Pressable, StyleSheet, View } from 'react-native';
 
 interface BottomNavigationProps {
   activeTab: 'pr' | 'dashboard' | 'account';

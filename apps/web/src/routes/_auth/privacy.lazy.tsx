@@ -1,8 +1,8 @@
-import { createLazyFileRoute } from '@tanstack/react-router';
-import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useTranslation } from '@dropit/i18n';
+import { createLazyFileRoute } from '@tanstack/react-router';
+import { Link } from '@tanstack/react-router';
 
 // Privacy Policy Types
 type ProcessingPurpose = {

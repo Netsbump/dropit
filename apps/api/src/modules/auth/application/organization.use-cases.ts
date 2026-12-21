@@ -1,6 +1,6 @@
 import { Organization } from '../domain/organization/organization.entity';
-import { IOrganizationRepository } from './ports/organization.repository.port';
 import { IOrganizationUseCases } from './ports/organization-use-cases.port';
+import { IOrganizationRepository } from './ports/organization.repository.port';
 
 /**
  * Organization Use Cases Implementation

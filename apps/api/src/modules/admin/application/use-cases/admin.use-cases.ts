@@ -1,9 +1,9 @@
 import { Inject, Injectable } from '@nestjs/common';
+import { IAdminUseCases } from '../ports/admin-use-cases.port';
 import {
   ADMIN_REPOSITORY,
   IAdminRepository,
 } from '../ports/admin.repository.port';
-import { IAdminUseCases } from '../ports/admin-use-cases.port';
 
 @Injectable()
 export class AdminUseCases implements IAdminUseCases {

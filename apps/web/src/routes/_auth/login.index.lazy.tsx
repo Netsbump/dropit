@@ -1,8 +1,8 @@
-import { createLazyFileRoute, useNavigate } from '@tanstack/react-router';
-import { LoginEmailForm } from '@/features/auth/login-email-form';
 import { AuthFormHeader } from '@/features/auth/auth-form-header';
 import { AuthLayout } from '@/features/auth/auth-layout';
+import { LoginEmailForm } from '@/features/auth/login-email-form';
 import { useTranslation } from '@dropit/i18n';
+import { createLazyFileRoute, useNavigate } from '@tanstack/react-router';
 
 export const Route = createLazyFileRoute('/_auth/login/')({
   component: Login,

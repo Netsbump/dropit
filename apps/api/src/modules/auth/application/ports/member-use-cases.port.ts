@@ -1,5 +1,5 @@
-import { CoachFilterConditions } from './member.repository.port';
 import type { OrganizationRole } from '@dropit/schemas';
+import { CoachFilterConditions } from './member.repository.port';
 
 /**
  * Member Use Cases Port
@@ -19,6 +19,12 @@ export interface IMemberUseCases {
    * Get the IDs of the athletes of an organization
    */
   getAthleteUserIds(organizationId: string): Promise<string[]>;
+
+  /**
+   * List the IDs of the athletes of an organization.
+   * Returns an empty array when the organization has no athletes.
+   */
+  listAthleteUserIds(organizationId: string): Promise<string[]>;
 
   /**
    * Check if a user is a coach of an organization

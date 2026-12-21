@@ -1,6 +1,4 @@
-import { authClient } from '@/lib/auth-client';
-import { createFileRoute, redirect } from '@tanstack/react-router';
-import { useTranslation } from '@dropit/i18n';
+import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
   Card,
@@ -9,16 +7,18 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
+import { authClient } from '@/lib/auth-client';
+import { useTranslation } from '@dropit/i18n';
+import { createFileRoute, redirect } from '@tanstack/react-router';
 import {
-  Smartphone,
-  Download,
   Apple,
   ArrowRight,
   CheckCircle,
+  Download,
+  Smartphone,
   Star,
 } from 'lucide-react';
-import { Badge } from '@/components/ui/badge';
-import { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 
 const handleDownload = (platform: 'ios' | 'android') => {
   // TODO: Implémenter les liens de téléchargement

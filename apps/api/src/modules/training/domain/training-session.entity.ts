@@ -6,9 +6,9 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
-import { Workout } from './workout.entity';
-import { AthleteTrainingSession } from './athlete-training-session.entity';
 import { Organization } from '../../auth/domain/organization/organization.entity';
+import { AthleteTrainingSession } from './athlete-training-session.entity';
+import { Workout } from './workout.entity';
 
 @Entity()
 export class TrainingSession {

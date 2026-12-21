@@ -6,8 +6,8 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
-import { Complex } from './complex.entity';
 import { User } from '../../auth/domain/auth/user.entity';
+import { Complex } from './complex.entity';
 
 @Entity()
 export class ComplexCategory {

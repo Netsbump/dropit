@@ -1,6 +1,6 @@
 import { TrainingSessionDto } from '@dropit/schemas';
-import { WorkoutMapper } from './workout.mapper';
 import { TrainingSession } from '../../domain/training-session.entity';
+import { WorkoutMapper } from './workout.mapper';
 
 export const TrainingSessionMapper = {
   toDto(trainingSession: TrainingSession): TrainingSessionDto {

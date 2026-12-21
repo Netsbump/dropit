@@ -1,7 +1,10 @@
-import { createFileRoute } from '@tanstack/react-router';
-import { useTranslation } from '@dropit/i18n';
-import { usePageMeta } from '@/hooks/use-page-meta';
-import { useEffect, useState } from 'react';
+import {
+  Accordion,
+  AccordionContent,
+  AccordionItem,
+  AccordionTrigger,
+} from '@/components/ui/accordion';
+import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
@@ -9,7 +12,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
 import {
   Dialog,
   DialogContent,
@@ -17,13 +19,11 @@ import {
   DialogTitle,
 } from '@/components/ui/dialog';
 import { ScrollArea } from '@/components/ui/scroll-area';
-import { Mail, FileText, Shield, HelpCircle } from 'lucide-react';
-import {
-  Accordion,
-  AccordionContent,
-  AccordionItem,
-  AccordionTrigger,
-} from '@/components/ui/accordion';
+import { usePageMeta } from '@/hooks/use-page-meta';
+import { useTranslation } from '@dropit/i18n';
+import { createFileRoute } from '@tanstack/react-router';
+import { FileText, HelpCircle, Mail, Shield } from 'lucide-react';
+import { useEffect, useState } from 'react';
 
 export const Route = createFileRoute('/_home/help')({
   component: RouteComponent,

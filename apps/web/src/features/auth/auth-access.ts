@@ -4,8 +4,8 @@ import {
   globalRoleSchema,
   organizationRoleSchema,
 } from '@dropit/schemas';
-import { canAccessBackOffice } from './auth-role';
 import { getMemberRole, getSession } from './auth-queries';
+import { canAccessBackOffice } from './auth-role';
 
 function resolveUserRole(role: unknown) {
   const parsedUserRole = globalRoleSchema.safeParse(role);

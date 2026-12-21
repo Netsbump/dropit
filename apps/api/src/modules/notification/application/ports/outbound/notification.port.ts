@@ -1,5 +1,5 @@
-import { OtpParams } from '../inbound/notification-use-cases.port';
 import type { InvitableOrganizationRole } from '@dropit/schemas';
+import { OtpParams } from '../inbound/notification-use-cases.port';
 
 export const KIND = {
   OTP: 'otp',

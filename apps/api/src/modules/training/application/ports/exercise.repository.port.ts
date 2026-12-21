@@ -1,5 +1,5 @@
-import { Exercise } from '../../domain/exercise.entity';
 import { CoachFilterConditions } from '../../../auth/application/ports/member.repository.port';
+import { Exercise } from '../../domain/exercise.entity';
 
 export const EXERCISE_REPO = Symbol('EXERCISE_REPO');
 

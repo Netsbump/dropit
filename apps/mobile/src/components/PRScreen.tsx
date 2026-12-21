@@ -1,20 +1,20 @@
-import React, { useRef, useState, useEffect } from 'react';
-import {
-  View,
-  Text,
-  TextInput,
-  Pressable,
-  StyleSheet,
-  ScrollView,
-  Alert,
-} from 'react-native';
+import type { PersonalRecordDto } from '@dropit/schemas';
+import { LinearGradient } from 'expo-linear-gradient';
 import { StatusBar } from 'expo-status-bar';
 import { Search } from 'lucide-react-native';
-import BottomNavigation from './BottomNavigation';
-import { LinearGradient } from 'expo-linear-gradient';
-import { authClient } from '../lib/auth-client';
+import React, { useRef, useState, useEffect } from 'react';
+import {
+  Alert,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  TextInput,
+  View,
+} from 'react-native';
 import { api } from '../lib/api';
-import type { PersonalRecordDto } from '@dropit/schemas';
+import { authClient } from '../lib/auth-client';
+import BottomNavigation from './BottomNavigation';
 
 interface PRScreenProps {
   onTabPress: (tab: 'pr' | 'dashboard' | 'account') => void;

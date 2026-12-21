@@ -1,10 +1,3 @@
-import { zodResolver } from '@hookform/resolvers/zod';
-import { useMutation, useQueryClient } from '@tanstack/react-query';
-import { useForm } from 'react-hook-form';
-import { z } from 'zod';
-import { authClient } from '@/lib/auth-client';
-import { toast } from '@/hooks/use-toast';
-import { getAuthErrorKey } from '@/lib/auth-errors';
 import { Button } from '@/components/ui/button';
 import {
   Form,
@@ -15,7 +8,14 @@ import {
   FormMessage,
 } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
+import { toast } from '@/hooks/use-toast';
+import { authClient } from '@/lib/auth-client';
+import { getAuthErrorKey } from '@/lib/auth-errors';
 import { useTranslation } from '@dropit/i18n';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { useForm } from 'react-hook-form';
+import { z } from 'zod';
 
 type LoginEmailFormData = {
   email: string;

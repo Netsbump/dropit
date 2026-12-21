@@ -1,11 +1,11 @@
-import { createAuthClient } from 'better-auth/react';
+import AsyncStorage from '@react-native-async-storage/async-storage';
 import {
-  organizationClient,
   adminClient,
   emailOTPClient,
   inferAdditionalFields,
+  organizationClient,
 } from 'better-auth/client/plugins';
-import AsyncStorage from '@react-native-async-storage/async-storage';
+import { createAuthClient } from 'better-auth/react';
 
 // Configuration du client d'authentification pour React Native
 export const authClient = createAuthClient({

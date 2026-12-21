@@ -1,11 +1,5 @@
-import { useState, useEffect, useMemo } from 'react';
-import { useTranslation } from '@dropit/i18n';
-import { useQuery, useMutation, useQueryClient } from '@tanstack/react-query';
-import { useForm } from 'react-hook-form';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { z } from 'zod';
-import { api } from '@/lib/api';
-import { toast } from '@/hooks/use-toast';
+import { Alert, AlertDescription } from '@/components/ui/alert';
+import { Button } from '@/components/ui/button';
 import {
   Card,
   CardContent,
@@ -13,16 +7,6 @@ import {
   CardHeader,
   CardTitle,
 } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { Input } from '@/components/ui/input';
-import {
-  Form,
-  FormControl,
-  FormField,
-  FormItem,
-  FormLabel,
-  FormMessage,
-} from '@/components/ui/form';
 import {
   Dialog,
   DialogContent,
@@ -31,9 +15,25 @@ import {
   DialogHeader,
   DialogTitle,
 } from '@/components/ui/dialog';
+import {
+  Form,
+  FormControl,
+  FormField,
+  FormItem,
+  FormLabel,
+  FormMessage,
+} from '@/components/ui/form';
+import { Input } from '@/components/ui/input';
 import { Skeleton } from '@/components/ui/skeleton';
-import { Alert, AlertDescription } from '@/components/ui/alert';
+import { toast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
+import { useTranslation } from '@dropit/i18n';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
 import { AlertCircle } from 'lucide-react';
+import { useEffect, useMemo, useState } from 'react';
+import { useForm } from 'react-hook-form';
+import { z } from 'zod';
 import { useSession } from '../auth/auth-queries';
 
 type AthleteFormData = {
@@ -193,9 +193,7 @@ export function AthleteProfileSection() {
       form.reset({
         firstName: athlete.firstName,
         lastName: athlete.lastName,
-        birthday: athlete.birthday
-          ? new Date(athlete.birthday).toISOString().split('T')[0]
-          : '',
+        birthday: athlete.birthday ?? '',
         country: athlete.country || '',
       });
     }
@@ -214,9 +212,7 @@ export function AthleteProfileSection() {
       form.reset({
         firstName: athlete.firstName,
         lastName: athlete.lastName,
-        birthday: athlete.birthday
-          ? new Date(athlete.birthday).toISOString().split('T')[0]
-          : '',
+        birthday: athlete.birthday ?? '',
         country: athlete.country || '',
       });
     }

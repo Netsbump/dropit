@@ -1,4 +1,3 @@
-import { api } from '@/lib/api';
 import { Button } from '@/components/ui/button';
 import { Card, CardContent } from '@/components/ui/card';
 import {
@@ -16,14 +15,15 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
-import { Textarea } from '@/components/ui/textarea';
-import { createWorkoutSchema, WorkoutDto } from '@dropit/schemas';
-import { useQuery } from '@tanstack/react-query';
-import { UseFormReturn } from 'react-hook-form';
-import { Copy, Search } from 'lucide-react';
 import { Switch } from '@/components/ui/switch';
-import { z } from 'zod';
+import { Textarea } from '@/components/ui/textarea';
+import { api } from '@/lib/api';
+import { WorkoutDto, createWorkoutSchema } from '@dropit/schemas';
+import { useQuery } from '@tanstack/react-query';
+import { Copy, Search } from 'lucide-react';
 import { useState } from 'react';
+import { UseFormReturn } from 'react-hook-form';
+import { z } from 'zod';
 
 // Importer le schéma étendu depuis le stepper parent
 const extendedWorkoutSchema = createWorkoutSchema.extend({

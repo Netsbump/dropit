@@ -7,15 +7,15 @@ import {
   FormMessage,
 } from '@/components/ui/form';
 import { Input } from '@/components/ui/input';
-import { useTranslation } from '@dropit/i18n';
-import { zodResolver } from '@hookform/resolvers/zod';
-import { useForm } from 'react-hook-form';
-import * as z from 'zod';
-import { useMutation, useQueryClient } from '@tanstack/react-query';
 import { toast } from '@/hooks/use-toast';
-import { Mail, UserPlus } from 'lucide-react';
 import { api } from '@/lib/api';
 import { getAuthErrorKey } from '@/lib/auth-errors';
+import { useTranslation } from '@dropit/i18n';
+import { zodResolver } from '@hookform/resolvers/zod';
+import { useMutation, useQueryClient } from '@tanstack/react-query';
+import { Mail, UserPlus } from 'lucide-react';
+import { useForm } from 'react-hook-form';
+import * as z from 'zod';
 
 type AthleteInvitationFormProps = {
   formId: string;

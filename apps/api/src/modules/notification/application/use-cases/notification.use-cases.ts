@@ -1,7 +1,8 @@
+import { RequestAccessInput } from '@dropit/schemas';
 import {
   INotificationUseCases,
-  OtpParams,
   OrganizationInvitationParams,
+  OtpParams,
 } from '../ports/inbound/notification-use-cases.port';
 import {
   INotificationPort,
@@ -9,7 +10,6 @@ import {
   type NotificationRequest,
   RECIPIENT_TYPE,
 } from '../ports/outbound/notification.port';
-import { RequestAccessInput } from '@dropit/schemas';
 
 /**
  * Notification Use Cases Implementation

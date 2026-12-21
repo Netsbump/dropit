@@ -1,116 +1,118 @@
 import { MikroOrmModule } from '@mikro-orm/nestjs';
-import { forwardRef, Module } from '@nestjs/common';
+import { Module, forwardRef } from '@nestjs/common';
 
 import { AthletesModule } from '../athletes/athletes.module';
 import { AuthModule } from '../auth/auth.module';
 
-import { Athlete } from '../athletes/domain/athlete.entity';
-import { Workout } from './domain/workout.entity';
-import { TrainingSession } from './domain/training-session.entity';
+import { AthleteEntity as Athlete } from '../database/entities/athlete.entity';
 import { AthleteTrainingSession } from './domain/athlete-training-session.entity';
-import { WorkoutCategory } from './domain/workout-category.entity';
-import { ExerciseCategory } from './domain/exercise-category.entity';
-import { WorkoutElement } from './domain/workout-element.entity';
 import { ComplexCategory } from './domain/complex-category.entity';
+import { Complex } from './domain/complex.entity';
+import { ExerciseCategory } from './domain/exercise-category.entity';
 import { ExerciseComplex } from './domain/exercise-complex.entity';
 import { Exercise } from './domain/exercise.entity';
-import { Complex } from './domain/complex.entity';
+import { TrainingSession } from './domain/training-session.entity';
+import { WorkoutCategory } from './domain/workout-category.entity';
+import { WorkoutElement } from './domain/workout-element.entity';
+import { Workout } from './domain/workout.entity';
 
-import { TrainingSessionController } from './interface/controllers/training-session.controller';
 import { AthleteTrainingSessionController } from './interface/controllers/athlete-training-session.controller';
-import { ComplexController } from './interface/controllers/complex.controller';
 import { ComplexCategoryController } from './interface/controllers/complex-category.controller';
+import { ComplexController } from './interface/controllers/complex.controller';
 import { ExerciseCategoryController } from './interface/controllers/exercise-category.controller';
 import { ExerciseController } from './interface/controllers/exercise.controller';
+import { TrainingSessionController } from './interface/controllers/training-session.controller';
 import { WorkoutCategoryController } from './interface/controllers/workout-category.controller';
 import { WorkoutController } from './interface/controllers/workout.controller';
 
-import { TrainingSessionUseCase } from './application/use-cases/training-session.use-cases';
-import { ComplexUseCase } from './application/use-cases/complex.use-cases';
+import { ExerciseCatalog } from './application/exercise-catalog';
 import { ComplexCategoryUseCase } from './application/use-cases/complex-category.use-cases';
+import { ComplexUseCase } from './application/use-cases/complex.use-cases';
 import { ExerciseCategoryUseCase } from './application/use-cases/exercise-category.use-cases';
 import { ExerciseUseCase } from './application/use-cases/exercise.use-cases';
+import { TrainingSessionUseCase } from './application/use-cases/training-session.use-cases';
 import { WorkoutCategoryUseCase } from './application/use-cases/workout-category.use-cases';
 import { WorkoutUseCases } from './application/use-cases/workout.use-cases';
 
-import { MikroTrainingSessionRepository } from './infrastructure/mikro-training-session.repository';
 import { MikroAthleteTrainingSessionRepository } from './infrastructure/mikro-athlete-training-session.repository';
-import { MikroExerciseComplexRepository } from './infrastructure/mikro-exercise-complex.repository';
-import { MikroComplexRepository } from './infrastructure/mikro-complex.repository';
 import { MikroComplexCategoryRepository } from './infrastructure/mikro-complex-category.repository';
+import { MikroComplexRepository } from './infrastructure/mikro-complex.repository';
 import { MikroExerciseCategoryRepository } from './infrastructure/mikro-exercise-category.repository';
+import { MikroExerciseComplexRepository } from './infrastructure/mikro-exercise-complex.repository';
 import { MikroExerciseRepository } from './infrastructure/mikro-exercise.repository';
+import { MikroTrainingSessionRepository } from './infrastructure/mikro-training-session.repository';
 import { MikroWorkoutCategoryRepository } from './infrastructure/mikro-workout-category.repository';
-import { MikroWorkoutRepository } from './infrastructure/mikro-workout.repository';
 import { MikroWorkoutElementRepository } from './infrastructure/mikro-workout-element.repository';
+import { MikroWorkoutRepository } from './infrastructure/mikro-workout.repository';
 
-import {
-  TRAINING_SESSION_REPO,
-  ITrainingSessionRepository,
-} from './application/ports/training-session.repository.port';
 import {
   ATHLETE_TRAINING_SESSION_REPO,
   IAthleteTrainingSessionRepository,
 } from './application/ports/athlete-training-session.repository.port';
 import {
-  EXERCISE_COMPLEX_REPO,
-  IExerciseComplexRepository,
-} from './application/ports/exercise-complex.repository.port';
+  COMPLEX_CATEGORY_REPO,
+  IComplexCategoryRepository,
+} from './application/ports/complex-category.repository.port';
 import {
   COMPLEX_REPO,
   IComplexRepository,
 } from './application/ports/complex.repository.port';
 import {
-  COMPLEX_CATEGORY_REPO,
-  IComplexCategoryRepository,
-} from './application/ports/complex-category.repository.port';
-import {
   EXERCISE_CATEGORY_REPO,
   IExerciseCategoryRepository,
 } from './application/ports/exercise-category.repository.port';
+import {
+  EXERCISE_COMPLEX_REPO,
+  IExerciseComplexRepository,
+} from './application/ports/exercise-complex.repository.port';
 import {
   EXERCISE_REPO,
   IExerciseRepository,
 } from './application/ports/exercise.repository.port';
 import {
-  WORKOUT_CATEGORY_REPO,
+  ITrainingSessionRepository,
+  TRAINING_SESSION_REPO,
+} from './application/ports/training-session.repository.port';
+import {
   IWorkoutCategoryRepository,
+  WORKOUT_CATEGORY_REPO,
 } from './application/ports/workout-category.repository.port';
 import {
-  WORKOUT_REPO,
-  IWorkoutRepository,
-} from './application/ports/workout.repository.port';
-import {
-  WORKOUT_ELEMENT_REPO,
   IWorkoutElementRepository,
+  WORKOUT_ELEMENT_REPO,
 } from './application/ports/workout-element.repository.port';
+import {
+  IWorkoutRepository,
+  WORKOUT_REPO,
+} from './application/ports/workout.repository.port';
 
+import { COMPLEX_CATEGORY_USE_CASES } from './application/ports/complex-category-use-cases.port';
+import { COMPLEX_USE_CASES } from './application/ports/complex-use-cases.port';
+import { EXERCISE_CATALOG } from './application/ports/exercise-catalog.port';
+import { EXERCISE_CATEGORY_USE_CASES } from './application/ports/exercise-category-use-cases.port';
+import { EXERCISE_USE_CASES } from './application/ports/exercise-use-cases.port';
 // Use cases ports
 import { TRAINING_SESSION_USE_CASES } from './application/ports/training-session-use-cases.port';
-import { WORKOUT_USE_CASES } from './application/ports/workout-use-cases.port';
-import { EXERCISE_USE_CASES } from './application/ports/exercise-use-cases.port';
-import { COMPLEX_USE_CASES } from './application/ports/complex-use-cases.port';
 import { WORKOUT_CATEGORY_USE_CASES } from './application/ports/workout-category-use-cases.port';
-import { EXERCISE_CATEGORY_USE_CASES } from './application/ports/exercise-category-use-cases.port';
-import { COMPLEX_CATEGORY_USE_CASES } from './application/ports/complex-category-use-cases.port';
+import { WORKOUT_USE_CASES } from './application/ports/workout-use-cases.port';
 
 // External dependencies
 import {
   ATHLETE_REPO,
   IAthleteRepository,
-} from '../athletes/application/ports/athlete.repository.port';
+} from '../athletes/application/ports/out/athlete.repository.port';
 import {
-  USER_USE_CASES,
-  IUserUseCases,
-} from '../auth/application/ports/user-use-cases.port';
-import {
-  MEMBER_USE_CASES,
   IMemberUseCases,
+  MEMBER_USE_CASES,
 } from '../auth/application/ports/member-use-cases.port';
 import {
-  ORGANIZATION_USE_CASES,
   IOrganizationUseCases,
+  ORGANIZATION_USE_CASES,
 } from '../auth/application/ports/organization-use-cases.port';
+import {
+  IUserUseCases,
+  USER_USE_CASES,
+} from '../auth/application/ports/user-use-cases.port';
 
 @Module({
   imports: [
@@ -191,6 +193,7 @@ import {
     ComplexCategoryUseCase,
     ExerciseCategoryUseCase,
     ExerciseUseCase,
+    ExerciseCatalog,
     WorkoutCategoryUseCase,
     WorkoutUseCases,
 
@@ -289,6 +292,16 @@ import {
       ],
     },
     {
+      provide: EXERCISE_CATALOG,
+      useFactory: (
+        exerciseRepo: IExerciseRepository,
+        memberUseCases: IMemberUseCases
+      ) => {
+        return new ExerciseCatalog(exerciseRepo, memberUseCases);
+      },
+      inject: [EXERCISE_REPO, MEMBER_USE_CASES],
+    },
+    {
       provide: COMPLEX_USE_CASES,
       useFactory: (
         complexRepo: IComplexRepository,
@@ -379,6 +392,7 @@ import {
     TRAINING_SESSION_USE_CASES,
     WORKOUT_USE_CASES,
     EXERCISE_USE_CASES,
+    EXERCISE_CATALOG,
     COMPLEX_USE_CASES,
     WORKOUT_CATEGORY_USE_CASES,
     EXERCISE_CATEGORY_USE_CASES,

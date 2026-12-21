@@ -1,13 +1,13 @@
+import { StatusBar } from 'expo-status-bar';
 import React from 'react';
 import {
-  View,
-  Text,
-  Pressable,
-  StyleSheet,
-  ScrollView,
   Alert,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
 } from 'react-native';
-import { StatusBar } from 'expo-status-bar';
 import { useAuth } from './AuthProvider';
 import BottomNavigation from './BottomNavigation';
 

@@ -1,7 +1,7 @@
-import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
+import { cn } from '@/lib/utils';
 import { useTranslation } from '@dropit/i18n';
-import { WORKOUT_ELEMENT_TYPES, TrainingSessionDto } from '@dropit/schemas';
+import { TrainingSessionDto, WORKOUT_ELEMENT_TYPES } from '@dropit/schemas';
 import { User } from 'lucide-react';
 
 interface TrainingSessionWeekViewProps {

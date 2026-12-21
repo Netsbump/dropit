@@ -1,10 +1,10 @@
-import { createFileRoute } from '@tanstack/react-router';
-import { useAuthRedirect } from '@/features/auth/use-auth-redirect';
-import { LoginOtpForm } from '@/features/auth/login-otp-form';
 import { AuthFormHeader } from '@/features/auth/auth-form-header';
-import { z } from 'zod';
-import { useTranslation } from '@dropit/i18n';
 import { AuthLayout } from '@/features/auth/auth-layout';
+import { LoginOtpForm } from '@/features/auth/login-otp-form';
+import { useAuthRedirect } from '@/features/auth/use-auth-redirect';
+import { useTranslation } from '@dropit/i18n';
+import { createFileRoute } from '@tanstack/react-router';
+import { z } from 'zod';
 
 export const Route = createFileRoute('/_auth/login/otp')({
   validateSearch: z.object({

@@ -5,8 +5,8 @@ import { seedCompetitorStatuses } from './competitor-status.seeder';
 import { seedOrganizations } from './organization.seeder';
 import { seedPersonalRecords } from './personal-record.seeder';
 import { seedPhysicalMetrics } from './physical-metric.seeder';
-import { seedWorkouts } from './workout.seeder';
 import { seedTrainingSessions } from './training-session.seeder';
+import { seedWorkouts } from './workout.seeder';
 
 export class MainSeeder extends Seeder {
   async run(em: EntityManager): Promise<void> {

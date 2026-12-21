@@ -1,5 +1,3 @@
-import { api } from '@/lib/api';
-import { cn } from '@/lib/utils';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import {
@@ -8,6 +6,8 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from '@/components/ui/dropdown-menu';
+import { api } from '@/lib/api';
+import { cn } from '@/lib/utils';
 import { useTranslation } from '@dropit/i18n';
 import { WORKOUT_ELEMENT_TYPES } from '@dropit/schemas';
 import { useQuery } from '@tanstack/react-query';

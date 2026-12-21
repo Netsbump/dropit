@@ -1,4 +1,4 @@
-import { api } from '@/lib/api';
+import { CreationDialog } from '@/components/shared/creation-dialog';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { CardContent, CardHeader } from '@/components/ui/card';
@@ -20,6 +20,8 @@ import {
 } from '@/components/ui/select';
 import { Separator } from '@/components/ui/separator';
 import { useToast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
+import { getCategoryBadgeVariant } from '@/utils';
 import {
   DndContext,
   DragEndEvent,
@@ -34,6 +36,7 @@ import {
   verticalListSortingStrategy,
 } from '@dnd-kit/sortable';
 import { CSS } from '@dnd-kit/utilities';
+import { useTranslation } from '@dropit/i18n';
 import {
   ComplexDto,
   UpdateComplexInput,
@@ -41,17 +44,14 @@ import {
 } from '@dropit/schemas';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';
-import { useTranslation } from '@dropit/i18n';
 import { format } from 'date-fns';
 import { fr } from 'date-fns/locale';
 import { GripVertical, Trash2 } from 'lucide-react';
 import { useMemo, useRef, useState } from 'react';
 import { UseFormReturn, useFieldArray, useForm } from 'react-hook-form';
 import { z } from 'zod';
-import { CreationDialog } from '@/components/shared/creation-dialog';
 import { ExerciseCreationForm } from '../exercises/exercise-creation-form';
 import { ComplexCategoryCreationForm } from './complex-category-creation-form';
-import { getCategoryBadgeVariant } from '@/utils';
 
 interface ComplexDetailProps {
   complex: ComplexDto;

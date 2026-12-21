@@ -1,4 +1,4 @@
-import { WorkoutDto, TrainingSessionDto } from '@dropit/schemas';
+import { TrainingSessionDto, WorkoutDto } from '@dropit/schemas';
 import { WorkoutCard } from './workout-card';
 
 interface WorkoutGridProps {

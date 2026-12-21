@@ -1,7 +1,7 @@
 import { EntityManager, EntityRepository } from '@mikro-orm/core';
-import { TrainingSession } from '../domain/training-session.entity';
-import { ITrainingSessionRepository } from '../application/ports/training-session.repository.port';
 import { Injectable } from '@nestjs/common';
+import { ITrainingSessionRepository } from '../application/ports/training-session.repository.port';
+import { TrainingSession } from '../domain/training-session.entity';
 
 @Injectable()
 export class MikroTrainingSessionRepository

@@ -1,15 +1,15 @@
+import { BlockConfigDto } from '@dropit/schemas';
 import {
   Check,
   Entity,
+  Enum,
   ManyToOne,
   PrimaryKey,
   Property,
-  Enum,
 } from '@mikro-orm/core';
 import { Complex } from './complex.entity';
 import { Exercise } from './exercise.entity';
 import { Workout } from './workout.entity';
-import { BlockConfigDto } from '@dropit/schemas';
 
 export const WORKOUT_ELEMENT_TYPES = {
   EXERCISE: 'exercise',

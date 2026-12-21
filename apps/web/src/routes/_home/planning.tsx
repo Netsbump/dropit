@@ -1,14 +1,14 @@
 import { PlanningCalendar } from '@/features/planning/planning-calendar';
 import { TrainingSessionDetailPopover } from '@/features/planning/training-session-detail-popover';
-import { api } from '@/lib/api';
+import { usePageMeta } from '@/hooks/use-page-meta';
 import { useToast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
 import { useTranslation } from '@dropit/i18n';
 import { EventClickArg } from '@fullcalendar/core';
 import { DateClickArg } from '@fullcalendar/interaction';
 import { useQuery } from '@tanstack/react-query';
 import { createFileRoute, useNavigate } from '@tanstack/react-router';
-import { useState, useEffect } from 'react';
-import { usePageMeta } from '@/hooks/use-page-meta';
+import { useEffect, useState } from 'react';
 
 export const Route = createFileRoute('/_home/planning')({
   component: PlanningPage,

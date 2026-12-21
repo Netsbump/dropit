@@ -1,15 +1,15 @@
 import { workoutContract } from '@dropit/contract';
-import { Controller, UseGuards, Inject } from '@nestjs/common';
+import { Controller, Inject, UseGuards } from '@nestjs/common';
 import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
+import { CurrentUser } from '../../../auth/infrastructure/decorators/auth.decorator';
+import { AuthenticatedUser } from '../../../auth/infrastructure/decorators/auth.decorator';
+import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
+import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
+import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
 import {
   IWorkoutUseCases,
   WORKOUT_USE_CASES,
 } from '../../application/ports/workout-use-cases.port';
-import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
-import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
-import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
-import { CurrentUser } from '../../../auth/infrastructure/decorators/auth.decorator';
-import { AuthenticatedUser } from '../../../auth/infrastructure/decorators/auth.decorator';
 import { WorkoutMapper } from '../mappers/workout.mapper';
 import { WorkoutPresenter } from '../presenters/workout.presenter';
 

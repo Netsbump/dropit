@@ -1,20 +1,20 @@
 import { BetterAuthOptions, User, betterAuth } from 'better-auth';
-import { createAuthMiddleware, APIError } from 'better-auth/api';
+import { APIError, createAuthMiddleware } from 'better-auth/api';
 import {
-  openAPI,
+  EmailOTPOptions,
   admin,
+  bearer,
   customSession,
   emailOTP,
-  bearer,
-  EmailOTPOptions,
+  openAPI,
 } from 'better-auth/plugins';
+import {
+  Invitation,
+  Organization,
+  organization,
+} from 'better-auth/plugins/organization';
 import { Pool } from 'pg';
 import { config } from '../../config/env.config';
-import {
-  organization,
-  Organization,
-  Invitation,
-} from 'better-auth/plugins/organization';
 
 export type SendVerificationOTP = Parameters<
   EmailOTPOptions['sendVerificationOTP']

@@ -1,5 +1,5 @@
 import React, { use, useEffect, useMemo, useState, createContext } from 'react';
-import { View, Text, ActivityIndicator, StyleSheet } from 'react-native';
+import { ActivityIndicator, StyleSheet, Text, View } from 'react-native';
 import { authClient } from '../lib/auth-client';
 import LoginScreen from './LoginScreen';
 

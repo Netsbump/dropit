@@ -1,7 +1,7 @@
 import { Injectable } from '@nestjs/common';
 import * as nodemailer from 'nodemailer';
-import { EmailData, IEmailTransport } from './email-channel.port';
 import { EmailSendFailedException } from '../../exceptions/infrastructure.exceptions';
+import { EmailData, IEmailTransport } from './email-channel.port';
 
 /**
  * Maildev Email Adapter (Development)

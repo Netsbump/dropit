@@ -1,4 +1,3 @@
-import { api } from '@/lib/api';
 import { FileUpload } from '@/components/ui/file-upload';
 import {
   Form,
@@ -17,6 +16,7 @@ import {
   SelectValue,
 } from '@/components/ui/select';
 import { useToast } from '@/hooks/use-toast';
+import { api } from '@/lib/api';
 import { CreateExerciseInput, createExerciseSchema } from '@dropit/schemas';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query';

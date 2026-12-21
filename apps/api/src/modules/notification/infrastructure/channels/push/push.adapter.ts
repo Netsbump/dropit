@@ -1,5 +1,5 @@
-import { NotificationServiceNotConfiguredException } from '../../exceptions/infrastructure.exceptions';
 import { NotificationRequest } from '../../../application/ports/outbound/notification.port';
+import { NotificationServiceNotConfiguredException } from '../../exceptions/infrastructure.exceptions';
 import { IPushChannel } from './push-channel.port';
 
 export class PushAdapter implements IPushChannel {

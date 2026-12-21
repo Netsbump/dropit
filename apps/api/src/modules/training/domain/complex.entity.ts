@@ -6,9 +6,9 @@ import {
   PrimaryKey,
   Property,
 } from '@mikro-orm/core';
+import { User } from '../../auth/domain/auth/user.entity';
 import { ComplexCategory } from './complex-category.entity';
 import { ExerciseComplex } from './exercise-complex.entity';
-import { User } from '../../auth/domain/auth/user.entity';
 
 @Entity()
 export class Complex {

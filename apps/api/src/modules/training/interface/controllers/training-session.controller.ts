@@ -1,17 +1,17 @@
 import { apiContract } from '@dropit/contract';
-import { Controller, UseGuards, Inject } from '@nestjs/common';
+import { Controller, Inject, UseGuards } from '@nestjs/common';
 import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
-import {
-  ITrainingSessionUseCases,
-  TRAINING_SESSION_USE_CASES,
-} from '../../application/ports/training-session-use-cases.port';
-import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
-import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
-import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
 import {
   AuthenticatedUser,
   CurrentUser,
 } from '../../../auth/infrastructure/decorators/auth.decorator';
+import { CurrentOrganization } from '../../../auth/infrastructure/decorators/organization.decorator';
+import { RequirePermissions } from '../../../auth/infrastructure/decorators/permissions.decorator';
+import { PermissionsGuard } from '../../../auth/infrastructure/guards/permissions.guard';
+import {
+  ITrainingSessionUseCases,
+  TRAINING_SESSION_USE_CASES,
+} from '../../application/ports/training-session-use-cases.port';
 import { TrainingSessionMapper } from '../mappers/training-session.mapper';
 import { TrainingSessionPresenter } from '../presenters/training-session.presenter';
 

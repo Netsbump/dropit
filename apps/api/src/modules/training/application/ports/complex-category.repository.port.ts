@@ -1,5 +1,5 @@
-import { ComplexCategory } from '../../domain/complex-category.entity';
 import { CoachFilterConditions } from '../../../auth/application/ports/member.repository.port';
+import { ComplexCategory } from '../../domain/complex-category.entity';
 
 export const COMPLEX_CATEGORY_REPO = Symbol('COMPLEX_CATEGORY_REPO');
 

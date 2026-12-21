@@ -1,17 +1,17 @@
 import { userContract } from '@dropit/contract';
 import { Controller, Inject } from '@nestjs/common';
 import { TsRestHandler, tsRestHandler } from '@ts-rest/nest';
-import {
-  AuthenticatedUser,
-  CurrentUser,
-} from '../../infrastructure/decorators/auth.decorator';
+import { UserException } from '../../application/exceptions/user.exceptions';
 import {
   IUserUseCases,
   USER_USE_CASES,
 } from '../../application/ports/user-use-cases.port';
+import {
+  AuthenticatedUser,
+  CurrentUser,
+} from '../../infrastructure/decorators/auth.decorator';
 import { UserMapper } from '../mappers/user.mapper';
 import { UserPresenter } from '../presenters/user.presenter';
-import { UserException } from '../../application/exceptions/user.exceptions';
 
 const c = userContract;
 

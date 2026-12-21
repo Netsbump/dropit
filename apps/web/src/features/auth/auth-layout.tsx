@@ -1,6 +1,6 @@
-import type { ReactNode } from 'react';
 import { AuthLogo } from '@/features/auth/auth-logo';
 import { ImageCard } from '@/features/auth/image-card';
+import type { ReactNode } from 'react';
 
 type AuthLayoutProps = {
   children: ReactNode;

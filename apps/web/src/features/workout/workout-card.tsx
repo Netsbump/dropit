@@ -7,9 +7,9 @@ import {
   CardHeader,
 } from '@/components/ui/card';
 import {
+  TrainingSessionDto,
   WORKOUT_ELEMENT_TYPES,
   WorkoutDto,
-  TrainingSessionDto,
 } from '@dropit/schemas';
 
 interface WorkoutCardProps {

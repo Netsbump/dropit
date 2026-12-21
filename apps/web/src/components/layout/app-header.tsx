@@ -1,10 +1,10 @@
-import { Link, useMatches, useRouter } from '@tanstack/react-router';
-import { ChevronLeft } from 'lucide-react';
 import { Avatar, AvatarFallback } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
+import { useSession } from '@/features/auth/auth-queries';
 import { usePageMeta } from '@/hooks/use-page-meta';
 import { useTranslation } from '@dropit/i18n';
-import { useSession } from '@/features/auth/auth-queries';
+import { Link, useMatches, useRouter } from '@tanstack/react-router';
+import { ChevronLeft } from 'lucide-react';
 interface Tab {
   label: string;
   path: string;

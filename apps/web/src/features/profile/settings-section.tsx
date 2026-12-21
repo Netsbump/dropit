@@ -1,6 +1,4 @@
-import { useTranslation } from '@dropit/i18n';
 import { Label } from '@/components/ui/label';
-import { Switch } from '@/components/ui/switch';
 import {
   Select,
   SelectContent,
@@ -8,6 +6,8 @@ import {
   SelectTrigger,
   SelectValue,
 } from '@/components/ui/select';
+import { Switch } from '@/components/ui/switch';
+import { useTranslation } from '@dropit/i18n';
 import { useState } from 'react';
 
 export function SettingsSection() {

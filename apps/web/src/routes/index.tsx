@@ -1,5 +1,5 @@
-import { createFileRoute, redirect } from '@tanstack/react-router';
 import { getSession } from '@/features/auth/auth-queries';
+import { createFileRoute, redirect } from '@tanstack/react-router';
 
 export const Route = createFileRoute('/')({
   beforeLoad: async () => {

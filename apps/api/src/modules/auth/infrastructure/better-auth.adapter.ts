@@ -1,18 +1,23 @@
-import { Inject, Injectable, OnModuleInit } from '@nestjs/common';
-import { createAuthConfig } from '../better-auth.config';
-import type { BetterAuthInstance } from '../better-auth.config';
-import type {
-  CustomSessionContext,
-  EnrichedSessionResult,
-} from '../better-auth.config';
 import {
-  INotificationUseCases,
-  NOTIFICATION_USE_CASES,
-} from '../../notification/application/ports/inbound/notification-use-cases.port';
+  type OrganizationRole,
+  invitableOrganizationRoleSchema,
+  organizationRoleSchema,
+} from '@dropit/schemas';
+import { Inject, Injectable, OnModuleInit } from '@nestjs/common';
+import type { Invitation } from 'better-auth/plugins/organization';
+import { parseUserId } from '../../../shared/kernel/identity';
+import {
+  ATHLETE_REPO,
+  IAthleteRepository,
+} from '../../athletes/application/ports/out/athlete.repository.port';
 import {
   IInvitationRecipientService,
   INVITATION_RECIPIENT_SERVICE,
 } from '../../invitations/application/ports/invitation-recipient.port';
+import {
+  INotificationUseCases,
+  NOTIFICATION_USE_CASES,
+} from '../../notification/application/ports/inbound/notification-use-cases.port';
 import {
   IMemberUseCases,
   MEMBER_USE_CASES,
@@ -21,16 +26,12 @@ import {
   IUserUseCases,
   USER_USE_CASES,
 } from '../application/ports/user-use-cases.port';
-import {
-  ATHLETE_REPO,
-  IAthleteRepository,
-} from '../../athletes/application/ports/athlete.repository.port';
-import {
-  invitableOrganizationRoleSchema,
-  organizationRoleSchema,
-  type OrganizationRole,
-} from '@dropit/schemas';
-import type { Invitation } from 'better-auth/plugins/organization';
+import { createAuthConfig } from '../better-auth.config';
+import type { BetterAuthInstance } from '../better-auth.config';
+import type {
+  CustomSessionContext,
+  EnrichedSessionResult,
+} from '../better-auth.config';
 
 /**
  * BetterAuthAdapter - Adapts the better-auth library for NestJS dependency injection.
@@ -113,7 +114,9 @@ export class BetterAuthAdapter implements OnModuleInit {
           ? parsedOrganizationRole.data
           : null;
       }
-      const athlete = await this.athleteRepository.findByUserId(user.id);
+      const athlete = await this.athleteRepository.findByUserId(
+        parseUserId(user.id)
+      );
       athleteId = athlete?.id ?? null;
     }
 

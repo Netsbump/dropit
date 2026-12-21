@@ -1,9 +1,9 @@
 import { WorkoutDto } from '@dropit/schemas';
-import { Workout } from '../../domain/workout.entity';
-import { ExerciseComplex } from '../../domain/exercise-complex.entity';
-import { WorkoutElement } from '../../domain/workout-element.entity';
-import { Exercise } from '../../domain/exercise.entity';
 import { Complex } from '../../domain/complex.entity';
+import { ExerciseComplex } from '../../domain/exercise-complex.entity';
+import { Exercise } from '../../domain/exercise.entity';
+import { WorkoutElement } from '../../domain/workout-element.entity';
+import { Workout } from '../../domain/workout.entity';
 
 // Type guards for WorkoutElement discrimination
 const isExerciseElement = (

@@ -1,7 +1,7 @@
-import { createLazyFileRoute } from '@tanstack/react-router';
-import { Link } from '@tanstack/react-router';
 import { Button } from '@/components/ui/button';
 import { useTranslation } from '@dropit/i18n';
+import { createLazyFileRoute } from '@tanstack/react-router';
+import { Link } from '@tanstack/react-router';
 
 export const Route = createLazyFileRoute('/_auth/terms')({
   component: Terms,

@@ -1,18 +1,18 @@
-import React, { useState, useEffect } from 'react';
-import {
-  View,
-  Text,
-  Pressable,
-  StyleSheet,
-  ScrollView,
-  FlatList,
-} from 'react-native';
+import type { TrainingSessionDto, WorkoutDto } from '@dropit/schemas';
 import { StatusBar } from 'expo-status-bar';
 import { ChevronLeft, ChevronRight } from 'lucide-react-native';
-import TrainingDetailScreen from './TrainingDetailScreen';
-import { authClient } from '../lib/auth-client';
+import React, { useState, useEffect } from 'react';
+import {
+  FlatList,
+  Pressable,
+  ScrollView,
+  StyleSheet,
+  Text,
+  View,
+} from 'react-native';
 import { api } from '../lib/api';
-import type { TrainingSessionDto, WorkoutDto } from '@dropit/schemas';
+import { authClient } from '../lib/auth-client';
+import TrainingDetailScreen from './TrainingDetailScreen';
 
 interface TrainingScreenProps {
   onBack: () => void;

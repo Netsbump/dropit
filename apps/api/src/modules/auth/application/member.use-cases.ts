@@ -1,9 +1,9 @@
+import type { OrganizationRole } from '@dropit/schemas';
+import { IMemberUseCases } from './ports/member-use-cases.port';
 import {
   CoachFilterConditions,
   IMemberRepository,
 } from './ports/member.repository.port';
-import { IMemberUseCases } from './ports/member-use-cases.port';
-import type { OrganizationRole } from '@dropit/schemas';
 
 /**
  * Member Use Cases Implementation
@@ -53,6 +53,18 @@ export class MemberUseCases implements IMemberUseCases {
         `Athlete members with organization id ${organizationId} not found`
       );
     }
+
+    return athleteMembers.map((member) => member.user.id);
+  }
+
+  /**
+   * List the IDs of the athletes of an organization
+   * @param organizationId - ID of the organization
+   * @returns Array of IDs of the athletes, empty when there are none
+   */
+  async listAthleteUserIds(organizationId: string): Promise<string[]> {
+    const athleteMembers =
+      await this.memberRepository.getAthleteUserIds(organizationId);
 
     return athleteMembers.map((member) => member.user.id);
   }

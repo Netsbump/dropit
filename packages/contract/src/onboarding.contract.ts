@@ -1,5 +1,5 @@
-import { z } from 'zod';
 import { accessSchema, invitableOrganizationRoleSchema } from '@dropit/schemas';
+import { z } from 'zod';
 
 export const onboardingContract = {
   requestCoachAccess: {
