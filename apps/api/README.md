@@ -167,6 +167,7 @@ Documentation is generated from ts-rest contracts in `packages/contract` and sha
 - [Hexagonal Architecture Guide](../../docs/architecture-hexagonale.md)
 - [Production Migrations Guide](../../docs/migrations-production.md)
 - Module-specific READMEs:
+  - `src/modules/athletes/test/README.md` (tests, fixtures et specs)
   - `src/modules/auth/README.md`
   - `src/modules/auth/README-permissions.md`
   - `src/modules/auth/README-onboarding.md`

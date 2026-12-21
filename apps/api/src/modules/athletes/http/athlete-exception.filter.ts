@@ -14,6 +14,7 @@ import { InvalidUuidError } from '../../../shared/utils/uuid';
 import { AthleteDomainError } from '../domain/athlete';
 import { CompetitorStatusDomainError } from '../domain/competitor-status';
 import { PersonalRecordDomainError } from '../domain/personal-record';
+import { PersonalRecordExerciseDomainError } from '../domain/personal-record-exercise';
 import { PhysicalMetricDomainError } from '../domain/physical-metric';
 
 type HttpErrorResponse = {
@@ -80,6 +81,7 @@ const toHttpErrorResponse = (error: unknown): HttpErrorResponse => {
     error instanceof AthleteDomainError ||
     error instanceof CompetitorStatusDomainError ||
     error instanceof PersonalRecordDomainError ||
+    error instanceof PersonalRecordExerciseDomainError ||
     error instanceof PhysicalMetricDomainError
   ) {
     return {
